@@ -71,7 +71,7 @@ renderer.setPixelRatio(window.devicePixelRatio);
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.1;
+renderer.toneMappingExposure = 0.85;
 renderer.setClearColor(0x05070d, 1);
 document.body.appendChild(renderer.domElement);
 
@@ -89,7 +89,7 @@ try {
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
   bloomPass = new UnrealBloomPass(
-    new THREE.Vector2(window.innerWidth, window.innerHeight), 0.55, 0.85, 0.62);
+    new THREE.Vector2(window.innerWidth, window.innerHeight), 0.25, 0.55, 0.78);
   composer.addPass(bloomPass);
   composer.addPass(new OutputPass());
   composer.setSize(window.innerWidth, window.innerHeight);
@@ -248,7 +248,7 @@ function build(remote, circuit) {
     rsiz[r] = rn === 'gf' ? 0.5 : 0.30;
     r++;
   }
-  addCloud(rpos.subarray(0, 3 * r), rcol.subarray(0, 3 * r), rsiz.subarray(0, r), 0.85, 0.95);
+  addCloud(rpos.subarray(0, 3 * r), rcol.subarray(0, 3 * r), rsiz.subarray(0, r), 0.55, 0.9);
 
   // 3. real wiring of the escape/steering circuit (668 n / ~19k synapses),
   //    drawn at the circuit's own soma positions
@@ -273,7 +273,7 @@ function build(remote, circuit) {
       const t = Math.pow(Math.abs(w) / wmax, 0.35);         // synapse count -> brightness
       const inh = w < 0;
       const c = inh ? [0.85, 0.22, 0.38] : [0.20, 0.75, 0.95];
-      const b = 0.06 + 0.30 * t;
+      const b = 0.015 + 0.09 * t;
       lcol.set([c[0] * b, c[1] * b, c[2] * b], (e * 2) * 3);
       lcol.set([c[0] * b, c[1] * b, c[2] * b], (e * 2 + 1) * 3);
     }
@@ -281,7 +281,7 @@ function build(remote, circuit) {
     lg.setAttribute('position', new THREE.BufferAttribute(lpos, 3));
     lg.setAttribute('color', new THREE.BufferAttribute(lcol, 3));
     const lm = new THREE.LineBasicMaterial({
-      vertexColors: true, transparent: true, opacity: 0.55,
+      vertexColors: true, transparent: true, opacity: 0.30,
       blending: THREE.AdditiveBlending, depthWrite: false,
     });
     const lines = new THREE.LineSegments(lg, lm);
@@ -299,7 +299,7 @@ function build(remote, circuit) {
       bcol.set(c, 3 * i);
       bsiz[i] = crole === 'gf' ? 0.5 : 0.16;
     }
-    addCloud(bpos, bcol, bsiz, 0.85, 0.9);
+    addCloud(bpos, bcol, bsiz, 0.55, 0.85);
   }
 
   // 4. giant fiber markers: two golden embers
@@ -348,7 +348,7 @@ function flash(neuron, isGF) {
   node.scale.set(isGF ? 3.4 : 0.9, isGF ? 3.4 : 0.9, 1);
   node.visible = true;
   const dur = isGF ? 0.7 : 0.38;
-  node.material.opacity = isGF ? 1.0 : 0.85;
+  node.material.opacity = isGF ? 0.9 : 0.45;
   flashState[idx] = { ttl: dur, dur, peak: node.material.opacity };
 }
 
