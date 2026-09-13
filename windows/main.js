@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { loadBrainData } from './src/data.js';
 import { circadianActivity, ThermalTempo } from './src/environment.js';
 import { listWindows, pollMouseButtons, win32Available } from './src/win32.js';
+import { startBrainDaemon } from './src/braind-bridge.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DEBUG = !!process.env.DESKTOPFLY_DEBUG;
@@ -37,7 +38,9 @@ let mouseMovedAt = 0;
 const thermal = new ThermalTempo();
 
 let brainData = null;
-let dataInfo = 'no data — run etl.py';
+let dataInfo = 'brain booting…';
+let daemon = null;             // the external brain (braind.py)
+let locomotorCircuit = null;   // spinal cord + leg motor circuit (body side)
 
 // The overlay spans every display, so the fly can walk and fly from one
 // monitor to the next the way it crosses any other part of the desktop.
@@ -124,7 +127,7 @@ function createBrain(d) {
     y: d.workArea.y + d.workArea.height - H - 18,
     width: W,
     height: H,
-    title: 'Fly Brain — FlyWire v783 (click = stimulate)',
+    title: 'Fly Brain — MaleCNS v1.0 (click = stimulate)',
     backgroundColor: '#080a10',
     skipTaskbar: true,
     alwaysOnTop: true,
@@ -166,14 +169,18 @@ function send(win, channel, payload) {
 }
 
 function buildTrayMenu() {
-  const multi = screen.getAllDisplays().length > 1;
   return Menu.buildFromTemplate([
     { label: 'Desktop Fly', enabled: false },
     { label: dataInfo, enabled: false },
     { type: 'separator' },
     {
       label: paused ? 'Resume' : 'Pause',
-      click: () => { paused = !paused; send(overlay, 'cmd', { name: 'pause', value: paused }); refreshTray(); },
+      click: () => {
+        paused = !paused;
+        if (daemon) daemon.send({ cmd: 'pause', value: paused });
+        send(overlay, 'cmd', { name: 'pause', value: paused });
+        refreshTray();
+      },
     },
     {
       label: 'Show/Hide Brain',
@@ -183,40 +190,30 @@ function buildTrayMenu() {
         if (brainVisible) brain.show(); else brain.hide();
       },
     },
-    { label: 'Escape Test (loom)', click: () => send(overlay, 'cmd', { name: 'escapeTest' }) },
     {
-      // Same electrode as clicking the cluster in the brain window, without
-      // having to aim at a rotating point cloud.
+      // Optogenetic electrode: writes INTO neurons; the body still obeys
+      // only their output. Nothing here commands the body directly.
       label: 'Stimulate Neurons',
       submenu: [
         ['Grooming — DNg11', 'groom'],
-        ['Walk forward — DNp09', 'walk'],
-        ['Backward walk — MDN', 'backward'],
-        ['Escape takeoff — giant fiber DNp01', 'escape'],
-        ['Raise wings — DNp02/04/11', 'wings'],
-        ['Startle — sensory (tap)', 'tap'],
-        ['Steer left — DNa left', 'steerLeft'],
-        ['Steer right — DNa right', 'steerRight'],
+        ['Walk forward — DNp09', 'fwd'],
+        ['Backward walk — MDN', 'mdn'],
+        ['Escape takeoff — giant fiber DNp01', 'gf'],
+        ['Raise wings — DNp02/04/11', 'escw'],
+        ['Startle — sensory (tap)', 'sens'],
+        ['Steer left — DNa left', 'dnaL'],
+        ['Steer right — DNa right', 'dnaR'],
       ].map(([label, group]) => ({
         label,
         click: () => send(overlay, 'cmd', { name: 'stim', group }),
       })),
     },
-    ...(multi ? [{ label: 'Send Fly to Next Display', click: sendFlyToNextDisplay }] : []),
-    { label: 'Add Fly', click: () => send(overlay, 'cmd', { name: 'addFly' }) },
-    { label: 'Remove Fly', click: () => send(overlay, 'cmd', { name: 'removeFly' }) },
-    { label: 'Scare Flies', click: () => send(overlay, 'cmd', { name: 'scareAll' }) },
     { type: 'separator' },
     { label: 'Quit', click: () => { app.isQuitting = true; app.quit(); } },
   ]);
 }
 
 function refreshTray() { if (tray) tray.setContextMenu(buildTrayMenu()); }
-
-// The fly crosses monitors on its own now; this just gives it a nudge.
-function sendFlyToNextDisplay() {
-  send(overlay, 'cmd', { name: 'flyToNextDisplay' });
-}
 
 // A display was plugged in or unplugged: resize the overlay to the new
 // virtual desktop and tell the scene about it.
@@ -334,21 +331,38 @@ app.commandLine.appendSwitch('disable-renderer-backgrounding');
 
 app.whenReady().then(() => {
   brainData = loadBrainData();
-  if (brainData) {
-    dataInfo = `FlyWire v783 · ${brainData.points.points.length} somas · `
-      + `circuit ${brainData.circuit.neurons.length}n/${brainData.circuit.edges.length}e`;
-    if (brainData.locomotor) dataInfo += ` · MaleCNS ${brainData.locomotor.neurons.length}n`;
+  locomotorCircuit = brainData?.locomotor || null;
+  if (brainData?.locomotor) {
+    dataInfo = `MaleCNS ${brainData.locomotor.neurons.length}n cord · brain booting…`;
   }
   if (!win32Available()) {
     process.stderr.write('win32: running without window terrain (koffi unavailable)\n');
   }
+
+  // wake the brain. The overlay and brain window start brainless and stand
+  // still; they connect when the connectome finishes loading.
+  daemon = startBrainDaemon();
+  daemon.onReady((meta) => {
+    dataInfo = `MaleCNS v1.0 · ${meta.n.toLocaleString()} neurons · full connectome`;
+    if (brainData?.locomotor) {
+      dataInfo += ` · cord ${brainData.locomotor.neurons.length}n`;
+    }
+    if (!brain) brain = createBrain(screen.getPrimaryDisplay());
+    refreshTray();
+    send(overlay, 'brain-meta', meta);
+  });
+  daemon.onTick((tick) => {
+    send(overlay, 'brain-tick', tick);
+    if (tick.spikes && tick.spikes.length && brain && brainVisible) {
+      send(brain, 'spikes', tick.spikes.map(([neuron, gf]) => ({ neuron, isGF: !!gf })));
+    }
+  });
 
   desktop = virtualBounds();
   overlay = createOverlay(desktop);
   overlay.webContents.once('did-finish-load', publishGeometry);
   overlay.on('resize', publishGeometry);
   overlay.on('move', publishGeometry);
-  if (brainData) brain = createBrain(screen.getPrimaryDisplay());
 
   tray = new Tray(nativeImage.createFromPath(path.join(HERE, 'assets', 'tray.png')));
   tray.setToolTip('Desktop Fly');
@@ -363,9 +377,17 @@ app.whenReady().then(() => {
   screen.on('display-metrics-changed', refitDesktop);
 });
 
-ipcMain.handle('brain-data', () => brainData);
-ipcMain.on('spikes', (_e, list) => send(brain, 'spikes', list));
-ipcMain.on('stimulate', (_e, req) => send(overlay, 'stimulate', req));
+ipcMain.handle('brain-data', () => ({
+  locomotor: locomotorCircuit,
+  remote: daemon?.state?.ready || null,
+  circuit: brainData?.circuit || null,
+}));
+ipcMain.on('brain-input', (_e, inputs) => daemon?.send({ cmd: 'inputs', ...inputs }));
+ipcMain.on('brain-stim', (_e, req) => daemon?.send(req));
+ipcMain.on('spikes', () => { /* spikes now flow from the brain daemon */ });
+ipcMain.on('stimulate', (_e, req) => {
+  if (daemon) daemon.send({ cmd: 'stimIdx', idx: req.indices, amount: req.strength, ms: req.durationMs });
+});
 
 app.on('window-all-closed', () => { /* tray-only app: stay alive */ });
 app.on('before-quit', () => {

@@ -16,7 +16,10 @@ contextBridge.exposeInMainWorld('flyAPI', {
   onTap: on('tap'),
   onCommand: on('cmd'),
   onRetarget: on('retarget'),
-  onStimulate: on('stimulate'),
+  onBrainMeta: on('brain-meta'),
+  onBrainTick: on('brain-tick'),
+  sendBrainInput: (inputs) => ipcRenderer.send('brain-input', inputs),
+  sendBrainStim: (req) => ipcRenderer.send('brain-stim', req),
   sendSpikes: (list) => ipcRenderer.send('spikes', list),
 
   // brain renderer

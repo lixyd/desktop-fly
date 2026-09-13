@@ -1,0 +1,68 @@
+name: build-windows
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install app dependencies (includes win32 koffi)
+        shell: pwsh
+        run: npm install --prefix windows
+
+      - name: Download neural data (weights.npz / brain.npz)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download data-v1 --repo "$env:GITHUB_REPOSITORY" --pattern 'data-v1.zip' --output data-v1.zip
+          Expand-Archive -Path data-v1.zip -DestinationPath stage
+
+      - name: Portable Python runtime + brain dependencies
+        shell: pwsh
+        run: |
+          $tag = "20260901"
+          $url = "https://github.com/astral-sh/python-build-standalone/releases/download/$tag/cpython-3.12.14+$tag-x86_64-pc-windows-msvc-install_only.tar.gz"
+          curl.exe -L -o runtime.tar.gz $url
+          New-Item -ItemType Directory -Force -Path stage/DesktopFly/runtime | Out-Null
+          tar -xzf runtime.tar.gz -C stage/DesktopFly/runtime --strip-components=1
+          $py = "stage/DesktopFly/runtime/python.exe"
+          & $py -m pip install --quiet --no-warn-script-location --target stage/DesktopFly/brain/brain-pylib numpy scipy numba pandas
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Assemble package
+        shell: pwsh
+        run: |
+          Copy-Item -Recurse -Force windows stage/DesktopFly/app
+          Remove-Item -Recurse -Force stage/DesktopFly/app/test -ErrorAction SilentlyContinue
+          Copy-Item brain/braind.py stage/DesktopFly/brain/
+          Copy-Item brain/fly_brain.py stage/DesktopFly/brain/
+          Copy-Item data/circuit.json stage/DesktopFly/data/
+          Copy-Item data/locomotor_circuit.json stage/DesktopFly/data/
+          Copy-Item data/brain_points.json stage/DesktopFly/data/
+          Copy-Item data/DATA_LICENSE.md stage/DesktopFly/data/ -ErrorAction SilentlyContinue
+          Copy-Item data/LOCOMOTOR_PROVENANCE.md stage/DesktopFly/data/ -ErrorAction SilentlyContinue
+          Copy-Item scripts/启动果蝇.bat stage/DesktopFly/
+          Copy-Item scripts/先读我-win.txt stage/DesktopFly/
+
+      - name: Zip
+        shell: pwsh
+        run: Compress-Archive -Path stage/DesktopFly -DestinationPath DesktopFly-win.zip
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DesktopFly-win
+          path: DesktopFly-win.zip

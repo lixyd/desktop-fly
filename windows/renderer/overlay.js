@@ -1,12 +1,14 @@
 // overlay.js — the desktop overlay renderer: buildScene() plus Coordinator
-// from main.swift. This is where the brain runs; the main process only feeds
-// it senses and tray commands.
+// from main.swift. The brain runs remotely (braind.py, the full 166,700-neuron
+// MaleCNS connectome); this side carries the body: spinal cord, leg mechanics,
+// rendering. It only ever obeys neural output.
 
 // relative rather than bare so the same module resolves in Node (tests)
 // and in the renderer without an inline importmap
 import * as THREE from '../node_modules/three/build/three.module.js';
-import { LIFSim, SpikeBus, SimulationClock } from '../src/sim.js';
+import { SimulationClock, makeSignals } from '../src/sim.js';
 import { SignalBuilder } from '../src/signals.js';
+import { RemoteBrain } from '../src/remotebrain.js';
 import { Fly, SHADOWS_ENABLED } from '../src/flymodel.js';
 import { clampf, rnd, lag } from '../src/util.js';
 
@@ -79,7 +81,6 @@ fitShadowCamera();
 
 const flies = [];
 let sim = null;
-let spikeBus = null;
 const signalBuilder = new SignalBuilder();
 const simulationClock = new SimulationClock();
 
@@ -90,7 +91,6 @@ let prevMouse = null;
 const mouseVel = { x: 0, y: 0 };
 const mouseVelRaw = { x: 0, y: 0 };   // last measurement, held between samples
 let mouseSampleDt = 0;                // real time since that measurement
-let loomOverride = 0;
 let msAccumulator = 0;
 
 let terrain = [];
@@ -121,54 +121,24 @@ function onAnyScreen(x, y, inset = 0) {
     && y > s.y0 + inset && y < s.y1 - inset);
 }
 
-// Tray-driven stimulation of a named population: the same electrode the brain
-// window's click applies, with the strengths and durations the behavior test
-// uses, so "Groom" here and a click on DNg11 there do the identical thing.
+// Optogenetic stimulation of a named neuron population: writes INTO the
+// brain like an electrode; the body still obeys only the neural output.
 const STIM_GROUPS = {
-  groom: ['groom', 0.25, 600],
-  walk: ['fwd', 0.25, 1200],
-  backward: ['mdn', 0.3, 600],
-  escape: ['gf', 0.5, 40],
-  wings: ['escw', 0.3, 600],
-  tap: ['sens', 0.45, 150],
-  steerLeft: ['dnaL', 0.3, 900],
-  steerRight: ['dnaR', 0.3, 900],
+  groom: { group: 'groom', amount: 0.25, ms: 600 },
+  fwd: { group: 'fwdL', amount: 0.25, ms: 1200 },
+  mdn: { group: 'mdnL', amount: 0.3, ms: 600 },
+  gf: { group: 'gf', amount: 0.5, ms: 40 },
+  escw: { group: 'escw', amount: 0.3, ms: 600 },
+  sens: { group: 'sens', amount: 0.45, ms: 150 },
+  dnaL: { group: 'dnaL', amount: 0.3, ms: 900 },
+  dnaR: { group: 'dnaR', amount: 0.3, ms: 900 },
 };
 
 function stimulateGroup(name) {
   if (!sim) return;
   const spec = STIM_GROUPS[name];
   if (!spec) return;
-  const [field, strength, durationMs] = spec;
-  sim.stimulate(sim[field], strength, durationMs);
-}
-
-// tray command: nudge the fly across to another monitor
-function flyToNextDisplay() {
-  const fly = flies[0];
-  if (!fly || !screens || screens.length < 2) return;
-  const here = screens.findIndex((s) => fly.pos.x > s.x0 && fly.pos.x < s.x1
-    && fly.pos.y > s.y0 && fly.pos.y < s.y1);
-  const next = screens[(Math.max(0, here) + 1) % screens.length];
-  fly.startFlight(bounds, {
-    target: {
-      x: rnd(next.x0 + 120, next.x1 - 120),
-      y: rnd(next.y0 + 120, next.y1 - 120),
-    },
-  });
-}
-
-function removeFly() {
-  if (flies.length <= 1) return;          // fly #1 carries the brain
-  const fly = flies.pop();
-  scene.remove(fly.node);
-}
-
-function scareAll() {
-  loomOverride = 0.6;                     // real stimulus into the real circuit for fly #1
-  for (const fly of flies.slice(1)) {
-    if (fly.state !== 'flying') fly.startFlight(bounds);
-  }
+  sim.stimulate(spec.group, spec.amount, spec.ms);
 }
 
 // a window appeared near the fly: a real looming object
@@ -189,7 +159,7 @@ function injectTap(p) {
   if (!sim || !fly) return;
   const d = Math.hypot(p.x - fly.pos.x, p.y - fly.pos.y);
   const strength = clampf(1 - d / 520, 0, 1);
-  if (strength > 0.05) sim.stimulate(sim.sens, 0.15 + strength * 0.35, 130);
+  if (strength > 0.05) sim.stimulate('sens', 0.15 + strength * 0.35, 130);
 }
 
 // Cursor kinematics -> looming drive for each eye of fly #1 + air puff.
@@ -227,7 +197,7 @@ function computeLoom(fly, mouse, dt) {
   // loom ~ rate of angular expansion, attenuated with distance
   let loom = clampf(approach / dist * 6, 0, 1) * clampf(1 - dist / 800, 0, 1);
   loom += clampf((130 - dist) / 130, 0, 1) * 0.5;          // hovering close = big object
-  loom = clampf(loom + loomOverride, 0, 1);
+  loom = clampf(loom, 0, 1);
   // split between eyes by bearing relative to heading
   const f = { x: Math.cos(fly.heading), y: Math.sin(fly.heading) };
   const rd = { x: rel.x / dist, y: rel.y / dist };
@@ -253,7 +223,7 @@ function frame(tMs) {
 function tick(dt) {
   let signals = null;
   const first = flies[0];
-  if (sim && first) {
+  if (sim && sim.alive && first) {
     const sensory = computeLoom(first, mouseScene, dt);
     const decayF = Math.exp(-4 * dt);
     windowLoomL *= decayF;
@@ -265,12 +235,10 @@ function tick(dt) {
     sim.gaitDrive = first.walkingIntensity;
     sim.gaitPhase = first.gaitPhasePublic;
     sim.legFeedback = first.legFeedback;
-    // circadian + sleep neuromodulation. Compressed: the LIF neurons sit
-    // just below threshold, so a raw multiplier silences them entirely —
-    // siesta should mean "less active", not comatose.
+    // circadian + sleep neuromodulation, delivered as modulation of the
+    // brain's own tonic drive (never as a body command)
     sim.activityScale = (1 - (1 - activity) * 0.35) * (sleepy ? 0.75 : 1);
     sim.sensoryGate = sleepy ? 0.55 : 1;
-    loomOverride = Math.max(0, loomOverride - dt * 1.2);   // override decays
     msAccumulator += dt * 1000;
     const steps = Math.min(50, Math.floor(msAccumulator));
     msAccumulator -= steps;
@@ -279,11 +247,11 @@ function tick(dt) {
     signals = signalBuilder.make(sim, dt);
     signals.tempo = tempo;
     signals.sleep = sleepy;
-
-    if (spikeBus) {
-      const events = spikeBus.popAll();
-      if (events.length) api.sendSpikes(events);
-    }
+  } else if (first) {
+    // brain still booting: no neural output exists, so the body just stands.
+    signals = makeSignals();
+    signals.tempo = tempo;
+    signals.sleep = sleepy;
   }
 
   for (let i = 0; i < flies.length; i++) {
@@ -324,11 +292,6 @@ api.onTap((p) => injectTap(p));
 api.onCommand((c) => {
   switch (c.name) {
     case 'pause': paused = c.value; lastTime = null; break;
-    case 'escapeTest': loomOverride = 0.6; break;
-    case 'addFly': addFly(); break;
-    case 'removeFly': removeFly(); break;
-    case 'scareAll': scareAll(); break;
-    case 'flyToNextDisplay': flyToNextDisplay(); break;
     case 'stim': stimulateGroup(c.group); break;
     default: break;
   }
@@ -356,20 +319,12 @@ api.onRetarget((size) => {
   }
 });
 
-api.onStimulate((req) => {
-  if (sim) sim.stimulate(req.indices, req.strength, req.durationMs);
-});
-
 (async () => {
   const data = await api.getBrainData();
-  if (data) {
-    spikeBus = new SpikeBus();
-    sim = new LIFSim(data.circuit, spikeBus, data.locomotor);
-    console.info(`Initialized WebGL renderer and ${sim.n} FlyWire neurons; `
-      + `${sim.locomotor?.n || 0} MaleCNS neurons; feedback clock 120 Hz`);
-  } else {
-    console.warn('no data/ — the fly falls back to legacy distance-based behavior');
-  }
+  sim = new RemoteBrain(data?.locomotor || null, null, api);
+  api.onBrainTick((tick) => sim.onTick(tick));
+  api.onBrainMeta((meta) => sim.onMeta(meta));
+  console.info('Body online; waiting for the 166,700-neuron brain to boot…');
   addFly();
   requestAnimationFrame(frame);
 })();

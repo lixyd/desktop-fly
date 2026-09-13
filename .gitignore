@@ -8,3 +8,11 @@ nohup.out
 /_*.mjs
 /_*.raw
 desktop.ini
+
+# distribution packaging
+dist/
+node_modules/
+runtime.tar.gz
+data-v1.zip
+DesktopFly-win.zip
+*.npz
