@@ -3,3 +3,8 @@ DesktopFly
 *.log
 nohup.out
 /*.png
+# Local diagnostic leftovers (one-off probe scripts, raw pixel dumps)
+/_*.cjs
+/_*.mjs
+/_*.raw
+desktop.ini

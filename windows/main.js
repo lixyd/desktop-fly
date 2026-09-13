@@ -91,7 +91,13 @@ function createOverlay(b) {
     fullscreenable: false,
     skipTaskbar: true,
     hasShadow: false,
-    focusable: false,
+    // focusable MUST stay true on Windows. A non-focusable window is treated
+    // as non-interactive, and Chromium then stops scheduling
+    // requestAnimationFrame for it: the renderer initialises, the logs look
+    // perfect, and the desktop stays permanently empty. The overlay never
+    // steals focus anyway — it passes the mouse straight through and is shown
+    // with showInactive(), so nothing the user is doing is interrupted.
+    focusable: true,
     alwaysOnTop: true,
     webPreferences: {
       preload: path.join(HERE, 'preload.mjs'),

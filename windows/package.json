@@ -1,7 +1,7 @@
 {
   "name": "desktop-fly-windows",
   "version": "1.1.0",
-  "description": "DesktopFly for Windows \u2014 a desktop fly with FlyWire and MaleCNS neural models",
+  "description": "DesktopFly for Windows — a desktop fly with FlyWire and MaleCNS neural models",
   "type": "module",
   "main": "main.js",
   "scripts": {
@@ -13,10 +13,10 @@
   },
   "license": "MIT",
   "dependencies": {
-    "three": "^0.169.0",
-    "koffi": "^2.9.0"
+    "koffi": "^2.9.0",
+    "three": "^0.169.0"
   },
   "devDependencies": {
-    "electron": "^32.2.0"
+    "electron": "^34.5.8"
   }
 }

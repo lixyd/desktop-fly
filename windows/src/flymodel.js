@@ -20,12 +20,18 @@ import { makeSignals } from './sim.js';
 import { LegDynamics, SixLegDynamics } from './legdynamics.js';
 
 export const SHADOWS_ENABLED = true;
-export const FLY_SCALE = 1.15;
+// Purely a rendering size. The macOS value 1.15 puts the body at ~34 px,
+// which on a 2560x1440 desktop is a speck lost in wallpaper. 2.0 is the
+// size the user settled on: ~60 px, clearly visible, still insect-scale.
+// Behaviour constants below are deliberately left exactly as they were —
+// the fly's reactions are not tied to how big it draws.
+export const FLY_SCALE = 2.0;
 export const EDGE_MARGIN = 50;
 // How close the fly's centre may get to the edge of the desktop while walking.
-// The body is ~30 px tall at FLY_SCALE, so the macOS value of 20 let the head
-// slide under the screen edge; this keeps the whole body on screen.
-export const EDGE_CLAMP = 45;
+// This one has to follow the drawn body size: at FLY_SCALE the model is
+// ~60 px tall, so the clamp clears half of that plus a small margin to keep
+// the head from sliding under the screen edge.
+export const EDGE_CLAMP = 60;
 export const SCARE_RADIUS = 110;     // legacy behavior (non-connectome flies) only
 export const NERVOUS_RADIUS = 240;   // legacy behavior only
 
