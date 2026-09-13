@@ -29,6 +29,8 @@ export NUMBA_NUM_THREADS=4
 export FLY_DEVICE=cpu
 export PYTHONUNBUFFERED=1
 
-exec env -u ELECTRON_RUN_AS_NODE \
+nohup env -u ELECTRON_RUN_AS_NODE \
   "$DIR/app/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron" \
-  "$DIR/app" --no-sandbox
+  "$DIR/app" --no-sandbox > /dev/null 2>&1 &
+disown
+exit 0
