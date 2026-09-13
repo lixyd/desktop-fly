@@ -6,7 +6,7 @@ on:
     tags: ['v*']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -20,7 +20,8 @@ jobs:
 
       - name: Install app dependencies (includes win32 koffi)
         shell: pwsh
-        run: npm install --prefix windows
+        working-directory: windows
+        run: npm install
 
       - name: Download neural data (weights.npz / brain.npz)
         shell: pwsh
@@ -45,10 +46,13 @@ jobs:
       - name: Assemble package
         shell: pwsh
         run: |
+          New-Item -ItemType Directory -Force -Path stage/DesktopFly/brain, stage/DesktopFly/data | Out-Null
           Copy-Item -Recurse -Force windows stage/DesktopFly/app
           Remove-Item -Recurse -Force stage/DesktopFly/app/test -ErrorAction SilentlyContinue
           Copy-Item brain/braind.py stage/DesktopFly/brain/
           Copy-Item brain/fly_brain.py stage/DesktopFly/brain/
+          Copy-Item stage/weights.npz stage/DesktopFly/data/
+          Copy-Item stage/brain.npz stage/DesktopFly/data/
           Copy-Item data/circuit.json stage/DesktopFly/data/
           Copy-Item data/locomotor_circuit.json stage/DesktopFly/data/
           Copy-Item data/brain_points.json stage/DesktopFly/data/
@@ -66,3 +70,9 @@ jobs:
         with:
           name: DesktopFly-win
           path: DesktopFly-win.zip
+
+      - name: Upload to v1.2.0 release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v1.2.0 DesktopFly-win.zip --repo "$env:GITHUB_REPOSITORY" --clobber
