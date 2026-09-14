@@ -76,6 +76,7 @@ function screenRects() {
 }
 
 function createOverlay(b) {
+  const isDarwin = process.platform === 'darwin';
   const win = new BrowserWindow({
     x: b.x,
     y: b.y,
@@ -101,7 +102,9 @@ function createOverlay(b) {
     // steals focus anyway — it passes the mouse straight through and is shown
     // with showInactive(), so nothing the user is doing is interrupted.
     focusable: true,
-    alwaysOnTop: true,
+    // macOS: desktop-pet layer — do not force always-on-top so normal windows
+    // can cover the fly. Windows keeps alwaysOnTop + screen-saver level.
+    alwaysOnTop: !isDarwin,
     webPreferences: {
       preload: path.join(HERE, 'preload.mjs'),
       backgroundThrottling: false,
@@ -113,8 +116,14 @@ function createOverlay(b) {
   win.setMinimumSize(1, 1);
   win.setBounds({ x: b.x, y: b.y, width: b.width, height: b.height });
   win.setIgnoreMouseEvents(true);                       // clicks pass through to the desktop
-  win.setAlwaysOnTop(true, 'screen-saver');
-  win.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+  if (isDarwin) {
+    // Join Spaces but do not force visibleOnFullScreen — fullscreen apps
+    // should be able to cover the pet (Electron has no true .desktopIcon).
+    win.setVisibleOnAllWorkspaces(true);
+  } else {
+    win.setAlwaysOnTop(true, 'screen-saver');
+    win.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+  }
   pipeConsole(win, 'overlay');
   win.loadFile(path.join(HERE, 'renderer', 'overlay.html'));
   return win;

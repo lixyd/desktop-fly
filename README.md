@@ -24,6 +24,14 @@ to stimulate it.
 
 ## Changelog
 
+### Unreleased — macOS desktop-pet layer
+
+- **macOS overlay sits under ordinary windows:** native AppKit fly window uses
+  `NSWindow.Level.desktopIcon` (above wallpaper, below normal apps) and drops
+  `.fullScreenAuxiliary` so fullscreen apps can cover it. Electron on darwin no
+  longer uses `setAlwaysOnTop(..., 'screen-saver')` / `visibleOnFullScreen`;
+  Windows overlay behavior is unchanged. Brain panel stays floating/interactive.
+
 ### 1.1.0 — 2026-09-05
 
 - **Motor-driven legs:** added a MaleCNS v1.0 extract with 1,045 neurons and

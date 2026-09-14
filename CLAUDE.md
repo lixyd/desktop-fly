@@ -7,6 +7,11 @@ there are no cross-specimen synapses in the extracted data. Wiring and contact
 counts are measured; neural dynamics, senses, body mechanics and behavior are
 models. Do not claim biologically calibrated walking from anatomical checks.
 
+**macOS window layer:** fly overlay uses `.desktopIcon` (native) / non–always-on-top
+Electron on darwin so ordinary and fullscreen windows cover the pet. Do not raise
+the overlay back to `.floating` / `screen-saver` without an explicit ask. Brain
+panels stay floating. Do not change connectome / circuit JSON.
+
 ## Files
 
 | file | contents |
