@@ -1,0 +1,4715 @@
+{
+  "format": 1,
+  "captured_at": "2026-10-07T16:30:49+0800",
+  "source_home": "/Users/xiaobai",
+  "category": "backup-desktop-hardware",
+  "encrypted": false,
+  "parts": [
+    {
+      "path": "snapshot.part0001",
+      "bytes": 47185920,
+      "sha256": "c7a1b292ea20a615884df693ca9bc320983d1d5e850690ce6184b1168c9a91b2"
+    },
+    {
+      "path": "snapshot.part0002",
+      "bytes": 47185920,
+      "sha256": "64dc78b89dfa602352de68823eec1060e3e96b825f9dc6786d61eee6e25853da"
+    },
+    {
+      "path": "snapshot.part0003",
+      "bytes": 47185920,
+      "sha256": "213a01bdd35ca0171c47fe9bd20f331d42171bc196a8637ac0dade5fe2b73728"
+    },
+    {
+      "path": "snapshot.part0004",
+      "bytes": 47185920,
+      "sha256": "6dbec6b79eddab3ceedd095b02647f8848215158d6fa4c025842664bca5e8a9c"
+    },
+    {
+      "path": "snapshot.part0005",
+      "bytes": 47185920,
+      "sha256": "bab63384f9be84fc2145daab8ce8b3ec76c24f5816cc68a1d5e8079e3bbbc3bb"
+    },
+    {
+      "path": "snapshot.part0006",
+      "bytes": 47185920,
+      "sha256": "de6d215938432775c0e01472c226dcaa08f17dbe47e8af9dbd1eb4f5a4cdd9e2"
+    },
+    {
+      "path": "snapshot.part0007",
+      "bytes": 47185920,
+      "sha256": "fa758ca3902cd515cec9bfc44259991f4646288365bf992bacbbe10d8004c620"
+    },
+    {
+      "path": "snapshot.part0008",
+      "bytes": 47185920,
+      "sha256": "cc5b13b6078c085795447b0f1918bfdb47d8877eaca3f4d2fbb06ab4f80e1940"
+    },
+    {
+      "path": "snapshot.part0009",
+      "bytes": 47185920,
+      "sha256": "a0854e95cbf0f17101c427784f96301ae1736034e9e497ee6a8f7766ea5d3010"
+    },
+    {
+      "path": "snapshot.part0010",
+      "bytes": 47185920,
+      "sha256": "724cf10cf50f7fcb0aa70398d7b50b9abb284f3cb784791002f44471a8f58c08"
+    },
+    {
+      "path": "snapshot.part0011",
+      "bytes": 47185920,
+      "sha256": "5ea6e542fb3cbe18c0c4d763dfc13eace479cc8df6f4b383351bd7fd30ffbdf6"
+    },
+    {
+      "path": "snapshot.part0012",
+      "bytes": 47185920,
+      "sha256": "dc636a4f2d4be57a4764e13a39ee28301dba0f3ac9f24baf73ea4db40af446db"
+    },
+    {
+      "path": "snapshot.part0013",
+      "bytes": 47185920,
+      "sha256": "9391dc4b4cb18239f530f2c2ff719e39b81e0a61a2b16cbe2a898a0faa4e524c"
+    },
+    {
+      "path": "snapshot.part0014",
+      "bytes": 47185920,
+      "sha256": "c8728b35d993d00a387f4479dedfb5c6dce4f546869790985338f2c1a510417b"
+    },
+    {
+      "path": "snapshot.part0015",
+      "bytes": 47185920,
+      "sha256": "24785e4c875206691c1d18dfc2b93a49e0150bc8694373f79126d97f05b0dcae"
+    },
+    {
+      "path": "snapshot.part0016",
+      "bytes": 47185920,
+      "sha256": "725f57f2517bda249ecd971161e279ad8cea80fe4f700f34f49bee3396ef4e59"
+    },
+    {
+      "path": "snapshot.part0017",
+      "bytes": 47185920,
+      "sha256": "8471c0951d51d7e1392eabbba419252eaa03fc362b877cc9c153d2927719d8a3"
+    },
+    {
+      "path": "snapshot.part0018",
+      "bytes": 47185920,
+      "sha256": "b1f6c9c2baad5324490542205599e1def40228fada749756df95f72aab3a141a"
+    },
+    {
+      "path": "snapshot.part0019",
+      "bytes": 47185920,
+      "sha256": "4c0faa454d55e58fd3bebcc5ae3549c6877b74e46755b1ac0286b51830ad6e45"
+    },
+    {
+      "path": "snapshot.part0020",
+      "bytes": 10630346,
+      "sha256": "2297ca16079241cf26cf971916a1873a20514b4dcf09cb490735ae14252349a7"
+    }
+  ],
+  "files": [
+    {
+      "path": "Projects/fly-brain/run_pet.sh",
+      "mode": 493,
+      "mtime_ns": 1789187479897127131,
+      "bytes": 531,
+      "sha256": "9c49d66807c6f0cd343a7d9db44bd8c7b7ee3c785c8b36534243f1ec0ec84f28"
+    },
+    {
+      "path": "Projects/fly-brain/LICENSE",
+      "mode": 420,
+      "mtime_ns": 1789187068719332309,
+      "bytes": 1068,
+      "sha256": "c8e2d5c8a418859147ca83f4bf27fb486e3fbef9bffd4825485210e687927116"
+    },
+    {
+      "path": "Projects/fly-brain/requirements.txt",
+      "mode": 420,
+      "mtime_ns": 1789187068736952149,
+      "bytes": 59,
+      "sha256": "a7f5c27c2812c4c492ca857379ea2626f42279e076a961470ab9ad7158d8fb30"
+    },
+    {
+      "path": "Projects/fly-brain/fly_eyes.py",
+      "mode": 420,
+      "mtime_ns": 1789187068736011309,
+      "bytes": 4286,
+      "sha256": "3e72f9d730408bae362897348c4569f62031c1629933ea167c6c7d80c9f609ae"
+    },
+    {
+      "path": "Projects/fly-brain/braind.py",
+      "mode": 420,
+      "mtime_ns": 1789286284448768066,
+      "bytes": 13155,
+      "sha256": "0733b371ff2bc66984655cf6541e8a960bf81876ad9e19c89c6c5c0b549f4172"
+    },
+    {
+      "path": "Projects/fly-brain/README.md",
+      "mode": 420,
+      "mtime_ns": 1789187068719517852,
+      "bytes": 13940,
+      "sha256": "6e5a7e250c7a798e430f13f515698ffe3882931e608a326cdf14a2367ba63818"
+    },
+    {
+      "path": "Projects/fly-brain/experiment.py",
+      "mode": 420,
+      "mtime_ns": 1789187068735783057,
+      "bytes": 2016,
+      "sha256": "9c29013cb2b32b679993a80c18f2f7994309702e5e33c11962daa86e5807db0f"
+    },
+    {
+      "path": "Projects/fly-brain/inject.py",
+      "mode": 420,
+      "mtime_ns": 1789187068736096101,
+      "bytes": 3414,
+      "sha256": "5d423940b776bb64134e727afd666311d5d348d5a2ddb13418adbfd4dac7f48c"
+    },
+    {
+      "path": "Projects/fly-brain/.gitignore",
+      "mode": 420,
+      "mtime_ns": 1789187068719211267,
+      "bytes": 349,
+      "sha256": "f71e7e9359864d254f9f182035fdcd670b55e71f63ecf6d64eb73c5ded541a6c"
+    },
+    {
+      "path": "Projects/fly-brain/build_brain.py",
+      "mode": 420,
+      "mtime_ns": 1789187068719683312,
+      "bytes": 9441,
+      "sha256": "3529334fecd90de721119bdaf62e1f3ca08055c07153f7457b6eb4fb74e7aa0f"
+    },
+    {
+      "path": "Projects/fly-brain/sweep.py",
+      "mode": 420,
+      "mtime_ns": 1789187068749967162,
+      "bytes": 3623,
+      "sha256": "d9e847ebec48a877327a351aa5658a7ea6bf5f4e020ee17d18cbac8cbe5e8e08"
+    },
+    {
+      "path": "Projects/fly-brain/requirements-gpu.txt",
+      "mode": 420,
+      "mtime_ns": 1789187068736879815,
+      "bytes": 164,
+      "sha256": "13e9a2fa21ea9861171d00a776aaad543f416b02e649f24408bb9ccad249ddca"
+    },
+    {
+      "path": "Projects/fly-brain/fly_brain.py",
+      "mode": 420,
+      "mtime_ns": 1789187068735899391,
+      "bytes": 5623,
+      "sha256": "dee024b56c929ecaafbfa76cfdf2cf98b5a77171edffd3d7df08121fafa74ee8"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/weights.npz",
+      "mode": 420,
+      "mtime_ns": 1789187549382991398,
+      "bytes": 205331565,
+      "sha256": "e00e3f2a9828c921fe1f093cc567bf45a85adad0526176be0aa1b8be09336eeb"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/brain.json",
+      "mode": 420,
+      "mtime_ns": 1789187549436486505,
+      "bytes": 320,
+      "sha256": "5fea5a8ac8f9c68765bbaaa31697cac5b09c8abbc324f380945dd206c2ef630c"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/brain.npz",
+      "mode": 420,
+      "mtime_ns": 1789187549433185731,
+      "bytes": 53396978,
+      "sha256": "bef7dddd63b459cdb5471869e32a5b9dd474748fa8348f0bda9b45122d4a39bf"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/raw/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+      "mode": 420,
+      "mtime_ns": 1789187386907358046,
+      "bytes": 1051241946,
+      "sha256": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/raw/body-neurotransmitters-male-cns-v1.0.feather",
+      "mode": 420,
+      "mtime_ns": 1789187535817826821,
+      "bytes": 43282834,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/raw/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "mode": 420,
+      "mtime_ns": 1789187531317736886,
+      "bytes": 14483314,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2"
+    },
+    {
+      "path": "Projects/fly-brain/fly-data/raw/optic-columns.xlsx",
+      "mode": 420,
+      "mtime_ns": 1789187388740604494,
+      "bytes": 111565,
+      "sha256": "d4af1cacb751036f7e84bfecc9bec79ca010066ac066559c29b566003ec080d3"
+    },
+    {
+      "path": "Projects/fly-brain/docs/index.html",
+      "mode": 420,
+      "mtime_ns": 1789187068735662723,
+      "bytes": 19667,
+      "sha256": "292aad67f1bfb81e6e6c596b274192b8ec27a4a22606c041aac24198bcf4510f"
+    },
+    {
+      "path": "Projects/fly-brain/docs/.nojekyll",
+      "mode": 420,
+      "mtime_ns": 1789187068719801104,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Projects/fly-brain/docs/assets/dashboard.png",
+      "mode": 420,
+      "mtime_ns": 1789187068721144698,
+      "bytes": 262098,
+      "sha256": "658ab1b44b38a75db0301363ee098a736e9220460ca79f3314384a3bd7cdd9a7"
+    },
+    {
+      "path": "Projects/fly-brain/docs/assets/video.mp4",
+      "mode": 420,
+      "mtime_ns": 1789187068735383512,
+      "bytes": 4359166,
+      "sha256": "486d953d6c19b49cc5bc24214509726aa1f13b8225094f4b16491df16e350e23"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/fly_dashboard.py",
+      "mode": 420,
+      "mtime_ns": 1789187068737333568,
+      "bytes": 6101,
+      "sha256": "110dfe974941b937eb15faaa01daee2f03c246e174c169579508ddad8bdefc33"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/fly_fighter.py",
+      "mode": 420,
+      "mtime_ns": 1789187068737457611,
+      "bytes": 21001,
+      "sha256": "ad29ad4509dbb461b4a0b13eb5d72802eb9d16c266a953aa8b8dbc74ff37cb95"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/dashboard.html",
+      "mode": 420,
+      "mtime_ns": 1789187068737228234,
+      "bytes": 11964,
+      "sha256": "6478c7360d437c37ca558399b638e48226cd59a66f6532356b736445aead4a7b"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/video.mp4",
+      "mode": 420,
+      "mtime_ns": 1789187068749762328,
+      "bytes": 4359166,
+      "sha256": "486d953d6c19b49cc5bc24214509726aa1f13b8225094f4b16491df16e350e23"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/README.md",
+      "mode": 420,
+      "mtime_ns": 1789187068737111775,
+      "bytes": 9720,
+      "sha256": "9b4aaaa5f923893ae3c4b10a0b7a564aa1a4815561c18efb6fabb59b1cd9ecb1"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/reservoir.py",
+      "mode": 420,
+      "mtime_ns": 1789187068738594119,
+      "bytes": 19274,
+      "sha256": "d3058018dbee38e28c052481c394d0601ddc7ce02b13342b0b9a1fe016b0fb18"
+    },
+    {
+      "path": "Projects/fly-brain/sshfighter/media/dashboard.png",
+      "mode": 420,
+      "mtime_ns": 1789187068738454118,
+      "bytes": 262098,
+      "sha256": "658ab1b44b38a75db0301363ee098a736e9220460ca79f3314384a3bd7cdd9a7"
+    },
+    {
+      "path": "Projects/fly-brain/notebooks/quickstart.ipynb",
+      "mode": 420,
+      "mtime_ns": 1789187068736765564,
+      "bytes": 164138,
+      "sha256": "470a0e39d19f7499d0dcb19ee33775e03272ea398012b4b1134f627cdf18f672"
+    },
+    {
+      "path": "Projects/desktop-fly/etl.py",
+      "mode": 420,
+      "mtime_ns": 1789283832265709891,
+      "bytes": 8277,
+      "sha256": "073a42b872dc1a37870eacd2779efe95d41dff091d47fd0c9cddf006d6c74f52"
+    },
+    {
+      "path": "Projects/desktop-fly/LICENSE",
+      "mode": 420,
+      "mtime_ns": 1789283832259242512,
+      "bytes": 1277,
+      "sha256": "8e644c828e8061c099787a633363537f9670ec01b704460f864c9284f769d256"
+    },
+    {
+      "path": "Projects/desktop-fly/Environment.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832258938509,
+      "bytes": 4376,
+      "sha256": "9c130e0f6f3e16ebf1e7ccbf42c11d82604bab428190b52f55e2da6fed54c48a"
+    },
+    {
+      "path": "Projects/desktop-fly/run-fly.bat",
+      "mode": 420,
+      "mtime_ns": 1789283832266211520,
+      "bytes": 1897,
+      "sha256": "cecfa8edd44e3874a78627a395144f3e9a0d6eb454554e2f19b73165d75d8e55"
+    },
+    {
+      "path": "Projects/desktop-fly/BeetleModel.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832258312838,
+      "bytes": 11132,
+      "sha256": "d32caaa2cf4f59a994c560fcccf3dc7cdfa1a24f4689c793ac225e0dddd815c0"
+    },
+    {
+      "path": "Projects/desktop-fly/README.md",
+      "mode": 420,
+      "mtime_ns": 1789380208304657819,
+      "bytes": 13111,
+      "sha256": "d001f0df1f013c3cedbd900b9c2dd700b945f10b3afa52fc5dfe82c0511d6353"
+    },
+    {
+      "path": "Projects/desktop-fly/BrainView.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832258496256,
+      "bytes": 23563,
+      "sha256": "4df11917877f4d7b5e36008fa35607753c63226e7e701a49e4db35700a85649f"
+    },
+    {
+      "path": "Projects/desktop-fly/build.sh",
+      "mode": 493,
+      "mtime_ns": 1789370447819607818,
+      "bytes": 372,
+      "sha256": "8a5fdbb80094a6fa978c1d87dbcee476d8e7a5f37db1e2240853a11a36dfb94b"
+    },
+    {
+      "path": "Projects/desktop-fly/Locomotor.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832259498888,
+      "bytes": 9781,
+      "sha256": "730d6794d4c10670c5e354749072626d26f474a3a68f31d65503d2a2ca7103ba"
+    },
+    {
+      "path": "Projects/desktop-fly/.gitignore",
+      "mode": 420,
+      "mtime_ns": 1789291861626301668,
+      "bytes": 248,
+      "sha256": "1fc6c3bb5103054d5f866bdf3ea4b1f802eadd4d00e3b24559850031d32d715d"
+    },
+    {
+      "path": "Projects/desktop-fly/DesktopFly",
+      "mode": 493,
+      "mtime_ns": 1789380218239185314,
+      "bytes": 676328,
+      "sha256": "7790a126f3defd275c87baa94766aa3c8693cf46d4d232920ab8d955d5e7cb04"
+    },
+    {
+      "path": "Projects/desktop-fly/LegDynamics.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832259372387,
+      "bytes": 11840,
+      "sha256": "c567199bcadb8bf41ef39992e5e5eb3a96030d30621f89be986d6b04f204eb9d"
+    },
+    {
+      "path": "Projects/desktop-fly/FlyModel.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832259128969,
+      "bytes": 42223,
+      "sha256": "39b3c743e94e5129503a76973803645f982d566fb90d408bc38dbaceed796445"
+    },
+    {
+      "path": "Projects/desktop-fly/LocomotorTests.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832259652681,
+      "bytes": 17795,
+      "sha256": "a9545591520a5d2f50fa1212cfb968127d46feeb9696c74984b1198cbc092504"
+    },
+    {
+      "path": "Projects/desktop-fly/main.swift",
+      "mode": 420,
+      "mtime_ns": 1789380208305782354,
+      "bytes": 52135,
+      "sha256": "88c5e29d11c3c3d185b6809ead5807a8822d9b44b5b2d1afbb5a6778d3bc872f"
+    },
+    {
+      "path": "Projects/desktop-fly/etl_malecns.py",
+      "mode": 420,
+      "mtime_ns": 1789283832265874059,
+      "bytes": 22871,
+      "sha256": "08677277932bb8803937835e990ce6309ae83a668061319762901efae1d9d146"
+    },
+    {
+      "path": "Projects/desktop-fly/CLAUDE.md",
+      "mode": 420,
+      "mtime_ns": 1789380208304019322,
+      "bytes": 13809,
+      "sha256": "c293209bb2605f716586403e97f6c05225afe1b3d58bcd064593d3b86fe29809"
+    },
+    {
+      "path": "Projects/desktop-fly/Sim.swift",
+      "mode": 420,
+      "mtime_ns": 1789283832259926475,
+      "bytes": 19704,
+      "sha256": "cdcd534594cfeda666ce22beb4a256c93baffdcb5473da18c5e0255ae83e046f"
+    },
+    {
+      "path": "Projects/desktop-fly/EVALUATION.md",
+      "mode": 420,
+      "mtime_ns": 1789283832258811467,
+      "bytes": 11589,
+      "sha256": "23b9eabac08f64b8e9594fe7c907dbdbdc2d7795f58d6a65b29342215be719b5"
+    },
+    {
+      "path": "Projects/desktop-fly/scripts/先读我-win.txt",
+      "mode": 420,
+      "mtime_ns": 1789291851117006558,
+      "bytes": 1389,
+      "sha256": "d8f204def44490a37a8865d1b5c9b7470560031380055368a4ce5b00ba1d7022"
+    },
+    {
+      "path": "Projects/desktop-fly/scripts/启动果蝇.bat",
+      "mode": 420,
+      "mtime_ns": 1789291839024817917,
+      "bytes": 1238,
+      "sha256": "f69b09b893b91cba80e4c423559d1853781c2738e35ec7347421c0aee9d52547"
+    },
+    {
+      "path": "Projects/desktop-fly/scripts/先读我.txt",
+      "mode": 420,
+      "mtime_ns": 1789289796121058302,
+      "bytes": 1616,
+      "sha256": "5575b773142ebf3fdee8ff01b74c231f9c723bf16725f4d6e1f5c1d05f4a7875"
+    },
+    {
+      "path": "Projects/desktop-fly/scripts/启动果蝇.command",
+      "mode": 493,
+      "mtime_ns": 1789370447845694873,
+      "bytes": 1413,
+      "sha256": "2b9edb86e39b9ac7701ec51d2b803cafdb09665204a4da668c16fe7cdda38889"
+    },
+    {
+      "path": "Projects/desktop-fly/scripts/package-mac.sh",
+      "mode": 493,
+      "mtime_ns": 1789292613874111394,
+      "bytes": 3337,
+      "sha256": "d148a4c6065bd7e0b6855c6aa5b0503717335459ffdaaabdfa1a79514934a0ef"
+    },
+    {
+      "path": "Projects/desktop-fly/.github/workflows/build-windows.yml",
+      "mode": 420,
+      "mtime_ns": 1789293642401122322,
+      "bytes": 3079,
+      "sha256": "3982d11d472bee984f510ec52b75815eb6fe8006bf24f36f5e26de2cf8a33873"
+    },
+    {
+      "path": "Projects/desktop-fly/brain/braind.py",
+      "mode": 420,
+      "mtime_ns": 1789328359266354145,
+      "bytes": 14073,
+      "sha256": "08b70f75060b498a7a6ea733be3ed287e186a4f5d97859ae4c1f95197934f740"
+    },
+    {
+      "path": "Projects/desktop-fly/brain/fly_brain.py",
+      "mode": 420,
+      "mtime_ns": 1789291738294595165,
+      "bytes": 5623,
+      "sha256": "dee024b56c929ecaafbfa76cfdf2cf98b5a77171edffd3d7df08121fafa74ee8"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/preload.mjs",
+      "mode": 420,
+      "mtime_ns": 1789286391982316536,
+      "bytes": 925,
+      "sha256": "6191cb92d3073fc60ca061a77a2ea57c53ad117c52cdae89be70af31be605aba"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/run-mac.sh",
+      "mode": 493,
+      "mtime_ns": 1789286872237429267,
+      "bytes": 511,
+      "sha256": "cbbf080da19fa2dc736667aa4d6a9da74e31381b2bf43d56b6e8099628cb1b89"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/README.md",
+      "mode": 420,
+      "mtime_ns": 1789283832266508105,
+      "bytes": 5989,
+      "sha256": "725153b46d8875516bed3bd2602e0232767a46ec06ebd9db4b34ba41eda25549"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/main.js",
+      "mode": 420,
+      "mtime_ns": 1789380208306205311,
+      "bytes": 14502,
+      "sha256": "8504e4e002b018261c41661ec91a39a973efae45aa22e69d47ecad99da4c4344"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/.gitignore",
+      "mode": 420,
+      "mtime_ns": 1789283832266375104,
+      "bytes": 36,
+      "sha256": "979324454d9a5d34c02fb372efaa668364d7a448089919ad311fdb4e421d211b"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/package-lock.json",
+      "mode": 420,
+      "mtime_ns": 1789284823031286940,
+      "bytes": 31470,
+      "sha256": "fb6e93132609137545cf2068ad98360efc3334d5500eb490e0ba93c065f1fbae"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/package.json",
+      "mode": 420,
+      "mtime_ns": 1789283832267048817,
+      "bytes": 625,
+      "sha256": "a73bd84714c6ae4dcd06587a944bacb35675e8761a690e619f0a74a60d6982db"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/renderer/overlay.js",
+      "mode": 420,
+      "mtime_ns": 1789286719651903266,
+      "bytes": 12247,
+      "sha256": "fb5494e29d4e9545092b595dbc76d95695357ecf332bc9b2d4048060b88b7829"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/renderer/overlay.html",
+      "mode": 420,
+      "mtime_ns": 1789283832267470904,
+      "bytes": 440,
+      "sha256": "651992c863c7310e9fef600308bc11af7f54cadd4fc8541fc5d7fa707ec78edf"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/renderer/brain.html",
+      "mode": 420,
+      "mtime_ns": 1789289493155413146,
+      "bytes": 1316,
+      "sha256": "5b13462927e399c53e24225a1dbaa570c87ab186fd51bb7d30aa593e63901b38"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/renderer/brain.js",
+      "mode": 420,
+      "mtime_ns": 1789295572777869978,
+      "bytes": 21107,
+      "sha256": "f7eef39c8fbf78b13d13cee0f94fceac6cddd9e090da4fb710f8a68827b350e0"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/test/random.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268926497,
+      "bytes": 460,
+      "sha256": "1ca0eb5415964aa4b93d975f27f4bc5f9029428b20f80c245e705e2eeffe8dfd"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/test/behaviortest.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268728371,
+      "bytes": 11287,
+      "sha256": "dbc7422d8f83bc301a677688a2238f83244720d74934137d9371073df61239fe"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/test/locomotortest.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268837080,
+      "bytes": 17855,
+      "sha256": "37e3c227bfbbd7d7032aa95e093b8ba5555be227647dd891adcd9cdcf1054869"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/test/simtest.js",
+      "mode": 420,
+      "mtime_ns": 1789283832269013373,
+      "bytes": 4252,
+      "sha256": "472b6cc70131d337e0bdb361e6e6d0e3a851ee63580d671ac7d4e71cf899d9c9"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/assets/tray@2x.png",
+      "mode": 420,
+      "mtime_ns": 1789287360013427914,
+      "bytes": 2555,
+      "sha256": "9190f3d05f327f23f7b4b7eb843099d7863cef41b716c8aee9558e6e4419590a"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/assets/tray.png",
+      "mode": 420,
+      "mtime_ns": 1789287360019361124,
+      "bytes": 965,
+      "sha256": "c5e1c77e74357b51c6d14fa301695f336bb19a6c073e96aa955dfa6ab8dceeb2"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/util.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268491453,
+      "bytes": 1749,
+      "sha256": "8b26503c4f57073edd2e5741bb83b7a41e39376a8e26b04228676d1c1d3e29a7"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/win32.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268575912,
+      "bytes": 5401,
+      "sha256": "39add1c7a3ab77e2e450d6fc2b9218a2254064307ac90d67a3618a8cdc055bb7"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/signals.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268284368,
+      "bytes": 1198,
+      "sha256": "16101e9cd4f496bb06e9c4694182beeecb36511d4fba7b359a4bceffb2bec5e3"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/sim.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268405952,
+      "bytes": 15239,
+      "sha256": "3bb118eabe65ff98f785045c925cc744b21abfc8655756391c4a8fe496f4928e"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/braind-bridge.js",
+      "mode": 420,
+      "mtime_ns": 1789286304260263755,
+      "bytes": 2112,
+      "sha256": "f96b728515a4d40cba01470a10aa4cf52a16b81e1cd4170a5059e1e59de389df"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/legdynamics.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268084575,
+      "bytes": 7683,
+      "sha256": "b2315b40a6e9b024b5416bb3a0536cab2b74aa81ec77b85742815e0a61d283b1"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/locomotor.js",
+      "mode": 420,
+      "mtime_ns": 1789283832268192867,
+      "bytes": 7059,
+      "sha256": "a00ad3935a555c09192f835a54ca89edc6173e5cf93c83797cd6b5bfc6123d2d"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/flymodel.js",
+      "mode": 420,
+      "mtime_ns": 1789287773554840379,
+      "bytes": 37876,
+      "sha256": "b850a6cc3868cc6ab5ae1a40822483471784bc553cfa77059c6c421856965aaa"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/data.js",
+      "mode": 420,
+      "mtime_ns": 1789283832267708989,
+      "bytes": 1671,
+      "sha256": "19fb05a36ffb2503fde84b38952c439e1f5385346f5d42e4bb048132d3b5137f"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/remotebrain.js",
+      "mode": 420,
+      "mtime_ns": 1789286381250663100,
+      "bytes": 3918,
+      "sha256": "b047e5b2873dc281e0956a17bfcc00d9aca22d5c6264cffc6821564debe3a062"
+    },
+    {
+      "path": "Projects/desktop-fly/windows/src/environment.js",
+      "mode": 420,
+      "mtime_ns": 1789283832267790198,
+      "bytes": 2216,
+      "sha256": "9709e5e69af9b4d35b2e4669a06efae4526b7ab698b3af10391297ed9efc31b7"
+    },
+    {
+      "path": "Projects/desktop-fly/data/locomotor_report.json",
+      "mode": 420,
+      "mtime_ns": 1789283832265576473,
+      "bytes": 24146,
+      "sha256": "453f2566bdb7652d9e17e2c8539c1b0f92b84f0db155f6f19738267ed337b358"
+    },
+    {
+      "path": "Projects/desktop-fly/data/DATA_LICENSE.md",
+      "mode": 420,
+      "mtime_ns": 1789283832261283943,
+      "bytes": 1563,
+      "sha256": "70859ae0977af0c4386c7a7b82fda0f0bb3c7ebc0de9d9070a887c234aced931"
+    },
+    {
+      "path": "Projects/desktop-fly/data/locomotor_circuit.json",
+      "mode": 420,
+      "mtime_ns": 1789283832265388597,
+      "bytes": 1076374,
+      "sha256": "8f76d94034dcf802453e3a0a8ed5342d122e57d37e2bb5ea28da66de0856f5d6"
+    },
+    {
+      "path": "Projects/desktop-fly/data/brain_points.json",
+      "mode": 420,
+      "mtime_ns": 1789283832262708828,
+      "bytes": 636590,
+      "sha256": "0b26b67d1faa2d380c057c501408b6327e03fb85c4c9dabc987a5933cc92f5da"
+    },
+    {
+      "path": "Projects/desktop-fly/data/circuit.json",
+      "mode": 420,
+      "mtime_ns": 1789283832263462708,
+      "bytes": 408374,
+      "sha256": "da53640e4dc7071c26892870ec5b28984c4cfc74c1c44d3a3cde0a2913579d0f"
+    },
+    {
+      "path": "Projects/desktop-fly/data/LOCOMOTOR_PROVENANCE.md",
+      "mode": 420,
+      "mtime_ns": 1789283832261387069,
+      "bytes": 5475,
+      "sha256": "192fb442d6739f7729a53ac1ff5483d4ca1890e9a0b0eece86900fd287eac6f6"
+    },
+    {
+      "path": "Projects/desktop-fly/assets/fly.png",
+      "mode": 420,
+      "mtime_ns": 1789283832260996024,
+      "bytes": 76095,
+      "sha256": "09a7c2670426892db6a08be54d84c777fbf8f7b7b289b8f62d2fa30add991e5b"
+    },
+    {
+      "path": "Projects/desktop-fly/assets/brain.png",
+      "mode": 420,
+      "mtime_ns": 1789283832260603646,
+      "bytes": 147351,
+      "sha256": "fb379e1cbcc9705da0de6a0964649d7049e96d773b3e5a04552b8f21b7fc16fe"
+    },
+    {
+      "path": "Projects/desktop-fly/assets/beetle.png",
+      "mode": 420,
+      "mtime_ns": 1789283832260275810,
+      "bytes": 50145,
+      "sha256": "1c1b577860a413d1d861e966fa3434a5a12055c235c7b389dc90f567891d5cb3"
+    },
+    {
+      "path": "Documents/拍照录屏一体/.repomixignore",
+      "mode": 420,
+      "mtime_ns": 1782541177653927209,
+      "bytes": 418,
+      "sha256": "5a62d2c52125d2c25f8b73111f106c11a311455499d16fae871d0311e3d9e942"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/LICENSE",
+      "mode": 420,
+      "mtime_ns": 1787667481754118077,
+      "bytes": 35141,
+      "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/keywords.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481753812658,
+      "bytes": 936,
+      "sha256": "1d8feb9ae0cc783dd121fd777acd97836c1d9e7f43614f7c515524f4132f798d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/README.md",
+      "mode": 420,
+      "mtime_ns": 1787667481694590705,
+      "bytes": 22192,
+      "sha256": "e4935e993d0c77885ee39d578893a79f71c5dea6fe6b031024ef68f5f87ee5ff"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/library.json",
+      "mode": 420,
+      "mtime_ns": 1787667481817388390,
+      "bytes": 816,
+      "sha256": "1fec5fcf04c593817693dcd6c47295ce3b6a19ed5c32640fdd434b2a30e6dfd6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/library.properties",
+      "mode": 420,
+      "mtime_ns": 1787667481753894409,
+      "bytes": 495,
+      "sha256": "e491d26171120cd1ac97af7d187ed42de0a2dfd34b5cf75dddc961971da6112a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tools/README.md",
+      "mode": 420,
+      "mtime_ns": 1787667481743947465,
+      "bytes": 397,
+      "sha256": "f2fc56c1556feb86016b22e7ec97336e2aac914d4b5e98785a59b58d9364be9e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tools/makever.py",
+      "mode": 493,
+      "mtime_ns": 1787667481744004215,
+      "bytes": 1616,
+      "sha256": "64354c23f1faec49a047b7e3d6ae0e41be30ce2aaf76b25de8577ac4868289e8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/images/lpf.png",
+      "mode": 420,
+      "mtime_ns": 1787667481693135154,
+      "bytes": 7387,
+      "sha256": "ab9f2b30b61f1e34f3faef845a1a20f9b808473d31283babed4cd6516107be95"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/images/PWM.audio.amplifier.with.only.1.transistor.power.0.when.RX.signal.is.idle.high.pdf",
+      "mode": 420,
+      "mtime_ns": 1787667481693988951,
+      "bytes": 69853,
+      "sha256": "ea1bfbc886c2727856490e305e95e7094953585ead85dfc901e663a4f4d4ba2d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/common.sh",
+      "mode": 493,
+      "mtime_ns": 1787667481743804631,
+      "bytes": 5358,
+      "sha256": "e91ecf09fc64b724198f43af3ed11d1c741d70b8c35c229760edfd7c374902ff"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/build-ci.sh",
+      "mode": 493,
+      "mtime_ns": 1787667481741048111,
+      "bytes": 1268,
+      "sha256": "893205e5c7000b610a735ee1e3cb0a66e65fb47e803dd79f16dc2eab75742912"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/astyle_core.conf",
+      "mode": 420,
+      "mtime_ns": 1787667481740918777,
+      "bytes": 582,
+      "sha256": "a690ccaa10e32b6b425d56ae7296ad97d1d7f888535e944efb13868273dbacc2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/restyle.sh",
+      "mode": 493,
+      "mtime_ns": 1787667481740980611,
+      "bytes": 371,
+      "sha256": "6dda2acc8efa1139d1c36155d4bc707686c97e6947b2b47b83621eb37d6e9c28"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/astyle_examples.conf",
+      "mode": 420,
+      "mtime_ns": 1787667481743862964,
+      "bytes": 785,
+      "sha256": "024ef913b9aa0b099ce2a1230477fdca0a3341fb1a7877883f8f348ff58ffe0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/mp3.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743313335,
+      "bytes": 2068,
+      "sha256": "a4456224e8441c2cf28b8e9584c206aa16ce56958efda7fbb1db15e883a8ddcf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/midi.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743493545,
+      "bytes": 786,
+      "sha256": "e328547551b296042514005e58dbe7c2c473f7f57850a6d328264b358ad82b75"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/Makefile",
+      "mode": 420,
+      "mtime_ns": 1787667481743239710,
+      "bytes": 5853,
+      "sha256": "ceada404548ef500364e16e6d157749aeee7efd4098877330e96a1f9626ad9b9"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/aac.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743615921,
+      "bytes": 654,
+      "sha256": "533c3af273d046b48b5254a1f08cd270797eb6880becd74972fa2f874f26576d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/mod.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481741163612,
+      "bytes": 688,
+      "sha256": "1758d117e6f8865e94ad2675ce4202af572eb963f3423b85f3133cfc7855744a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/gs-16b-2c-44100hz.flac",
+      "mode": 420,
+      "mtime_ns": 1787667481742696248,
+      "bytes": 1336528,
+      "sha256": "c080e589eba0b1e14acf86e90d0f04018001404941c7927a03050101a18ba548"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/opus.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743730797,
+      "bytes": 613,
+      "sha256": "0b615407c0971968b184b147b288610c6ca7b80db902b86f945016b33e97b71e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/test_8u_16.wav",
+      "mode": 420,
+      "mtime_ns": 1787667481743166918,
+      "bytes": 25740,
+      "sha256": "489c50d2dbc7474976ddc67e1f24034c9c0357c198d8d9baf14ff352144e87a4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/Serial.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743433003,
+      "bytes": 46,
+      "sha256": "9ae817429b69f4a702494a365927cdfc1460aee9136daa53f348ea485852ceaf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/pgmspace.h",
+      "mode": 420,
+      "mtime_ns": 1787667481742960875,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/wav.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743551045,
+      "bytes": 530,
+      "sha256": "135ebd350da7d122ca17a2af1adba3c44ff7684b075507acf59da547dd3cf3bf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/Arduino.h",
+      "mode": 420,
+      "mtime_ns": 1787667481743375878,
+      "bytes": 2436,
+      "sha256": "7388ca1568b7eae4ca1aa3bb95a6609fd8984880df7608fb16d0a99e35772d24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/tests/host/flac.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481743672005,
+      "bytes": 567,
+      "sha256": "69d434a49307ab907e96ce7096bc5a409b9d3a154a9899a9ecc20c5c025b151a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMIDIFromROM/furelise_mid.h",
+      "mode": 420,
+      "mtime_ns": 1787667481708888263,
+      "bytes": 68325,
+      "sha256": "07639d5c4d324936cd104da22ab4350457c63db87d9b412f9eed1863af711c1a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMIDIFromROM/jm_mozdi_mid.h",
+      "mode": 420,
+      "mtime_ns": 1787667481708536594,
+      "bytes": 190975,
+      "sha256": "fbb840a4ab9ab3b370ce61388d9e76c9b5726f045c9ed4eac26eb6f93ed2864f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMIDIFromROM/PlayMIDIFromROM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481708991264,
+      "bytes": 2104,
+      "sha256": "1adeff4de3419f732c670e0d323383fd5b5ac3605a0d8f2679bd5eaac158f6d0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMIDIFromROM/venture_mid.h",
+      "mode": 420,
+      "mtime_ns": 1787667481708686178,
+      "bytes": 47137,
+      "sha256": "9d706765f2421c7472724f1403f2a4c77e9a1650534380526711599c4d355a60"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayFLAC-SD-SPDIF/PlayFLAC-SD-SPDIF.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481701972590,
+      "bytes": 2271,
+      "sha256": "1df27377b6b38f6c36ad84e34e1d3e4763b59b20682675dae32420fe633ea2d8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayWAVFromFunction/PlayWAVFromFunction.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481737725338,
+      "bytes": 2424,
+      "sha256": "6a4875080b34c066b499e7d1bd16f820ab1a281bcb14a1c9728dcffb4342f76e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamOnHost/AudioOutputNullSlow.h",
+      "mode": 420,
+      "mtime_ns": 1787667481695316710,
+      "bytes": 1786,
+      "sha256": "738e32bc27705ed0c18c1364e8d0d841e47a7c7b1413be7c718fbd81aab9760d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamOnHost/AudioOutputLinuxDSP.h",
+      "mode": 420,
+      "mtime_ns": 1787667481694928749,
+      "bytes": 3367,
+      "sha256": "2072b20448ab529f4b83f09bbebe168f3d1815f1d2534b26daa3d440b9be2bf6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamOnHost/onHost",
+      "mode": 493,
+      "mtime_ns": 1787667481695187585,
+      "bytes": 1688,
+      "sha256": "9dec519f74e89ff8300051af5d088bafc3cb269b4d4039c345a847b017237504"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamOnHost/StreamOnHost.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481695066292,
+      "bytes": 3187,
+      "sha256": "aa85337ff750ab13499d891a0b94c9340dd248b849296a857f3660e2a0c7256c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamMP3FromHTTP/StreamMP3FromHTTP.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481704232939,
+      "bytes": 2860,
+      "sha256": "618b31c55259383a699266395927ca978cf045d4f3aac87c56e0200ca6ce56f3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMP3FromSPIFFS/PlayMP3FromSPIFFS.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481708120924,
+      "bytes": 1715,
+      "sha256": "4e5018181e9a10502ed05d4e0264837e63ab49e10c57f21d1df5af9d9bf1c3f8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMP3FromSPIFFS/data/pno-cs.mp3",
+      "mode": 420,
+      "mtime_ns": 1787667481707689838,
+      "bytes": 321664,
+      "sha256": "9c7e6236f940f7f84e3f27937e5cf7432387945afbaebbfd8b21c442628efa68"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToPWM/5steps.h",
+      "mode": 420,
+      "mtime_ns": 1787667481740794693,
+      "bytes": 832552,
+      "sha256": "157d8eb325c19cefc64b63cefba2eaecb72666331c1adfb4d7f802baeb45baee"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToPWM/PlayMODFromPROGMEMToPWM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481738922305,
+      "bytes": 935,
+      "sha256": "a136b05282fb0350d067bc96c92ae17250cdcacc6dc1a1de860fdabc448307bd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/WebRadio/web.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481701278544,
+      "bytes": 9319,
+      "sha256": "b4f197fa4048f381340b17de55ef151d4af42edd1e5448e1ce3d64b1507d4f03"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/WebRadio/WebRadio.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481701572671,
+      "bytes": 12573,
+      "sha256": "9a182c6d8dfeeac077899c009333dc7da41755bb4b1189b80d9e17d07499c9a1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/WebRadio/web.h",
+      "mode": 420,
+      "mtime_ns": 1787667481701392378,
+      "bytes": 3275,
+      "sha256": "9d7caa32b74f435e37d137dae240f7dfb9a1791bd2e1abc9b52e47c86da94621"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamMP3FromHTTPToSPDIF/StreamMP3FromHTTPToSPDIF.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481704606775,
+      "bytes": 3635,
+      "sha256": "7c27c40ca064a6bc49837d85e58fe79af4ee78594d237e2cbdcf8f21c18fcfa5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayAACFromPROGMEM/sampleaac.h",
+      "mode": 420,
+      "mtime_ns": 1787667481701059417,
+      "bytes": 207889,
+      "sha256": "3ae002db80dfc8fb3383b5a505cc003dad0a2fccec190a673eeaf487d1928f36"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayAACFromPROGMEM/homer.aac",
+      "mode": 420,
+      "mtime_ns": 1787667481700029410,
+      "bytes": 33704,
+      "sha256": "298ef22b35ef24660629e86cfe50babbc6c4a10cfdca34b9d2634780456ce48b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayAACFromPROGMEM/PlayAACFromPROGMEM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481699651449,
+      "bytes": 558,
+      "sha256": "8d49ae85245876c648e9f4f09e04b87884d4420e38ae3ef81ee9310c065c1db5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToPDM/5steps.h",
+      "mode": 420,
+      "mtime_ns": 1787667481698955069,
+      "bytes": 832552,
+      "sha256": "157d8eb325c19cefc64b63cefba2eaecb72666331c1adfb4d7f802baeb45baee"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToPDM/PlayMODFromPROGMEMToPDM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481695877798,
+      "bytes": 971,
+      "sha256": "61d5af8d9bc2e9245a7c3d675c336308c84999e2d95878fa8701114e3f6218bb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/TalkingClockI2S/TalkingClockI2S.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481695677171,
+      "bytes": 29457,
+      "sha256": "1f330ccd047063a844fa2bcc5f32e641b76b8b0a0c5d12b07d514520faa8bb42"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayFLACFromPROGMEMToDAC/PlayFLACFromPROGMEMToDAC.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481704076396,
+      "bytes": 645,
+      "sha256": "1d7eaff06ffdd97bbffdc58a52cbd5c9e35c0efdc336975aa80ab7df46809971"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayFLACFromPROGMEMToDAC/sample.h",
+      "mode": 420,
+      "mtime_ns": 1787667481703959104,
+      "bytes": 422152,
+      "sha256": "8389b13ae0d20a4b68b0c889fa498f79c922acc2e78036737f6589799d0f8a10"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToDAC/PlayMODFromPROGMEMToDAC.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481722587442,
+      "bytes": 1067,
+      "sha256": "68a7a409855dc1dd8f3de8ccc2765e3127873d606fda6a218c426d11c6f0deb1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMODFromPROGMEMToDAC/enigma.h",
+      "mode": 420,
+      "mtime_ns": 1787667481725804047,
+      "bytes": 1153289,
+      "sha256": "3d2274977a10d0ae351f67805f2cc7d8f27731464da3e17517486162526f3516"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayOpusFromLittleFS/PlayOpusFromLittleFS.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481738811429,
+      "bytes": 1501,
+      "sha256": "8e99ef4c79d5679a8e670043dbb71814377bcd4bd02602a70bbf0768ad43332c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayOpusFromLittleFS/data/gs-16b-2c-44100hz.opus",
+      "mode": 420,
+      "mtime_ns": 1787667481738727428,
+      "bytes": 219956,
+      "sha256": "373eec0b8a1e679df79be23b35d44cb502150242e40b7b43350be80204fe38da"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamMP3FromHTTP_SPIRAM/StreamMP3FromHTTP_SPIRAM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481699191113,
+      "bytes": 2898,
+      "sha256": "b822cfd2f625cfcdd2dd9ceb7c70570972754a7f7fd805faf17d7a9bb313ad66"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/StreamMP3FromHTTP_SPIRAM/Schema_Spiram.png",
+      "mode": 420,
+      "mtime_ns": 1787667481699496323,
+      "bytes": 22683,
+      "sha256": "d5e4abc931d5ad1336e02bcd2f324a06edf5c4bdd837dbfe6ca13648d7f21fbb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayRTTTLToI2SDAC/PlayRTTTLToI2SDAC.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481704397690,
+      "bytes": 1128,
+      "sha256": "51bbc63504cda572fed3c9ca95fdd90033a9fcfe2d0a77e224fb5da456df0067"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/MixerSample/MixerSample.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481709129515,
+      "bytes": 1673,
+      "sha256": "67577a64e6d938cde83585fbbb093392eec141f6b61bef99206cbb867a1e37c5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/MixerSample/viola.h",
+      "mode": 420,
+      "mtime_ns": 1787667481722373773,
+      "bytes": 3692298,
+      "sha256": "1b56bf06bbb91f84829cdff09ff80349504b30dcaf99c1d4dac4fdd6c9d3858f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayWAVFromPROGMEM/PlayWAVFromPROGMEM.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481725976465,
+      "bytes": 732,
+      "sha256": "34c7f728ff8955fb162913b69262ed9788b772a2d126bd44f867b73ac33287e5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayWAVFromPROGMEM/viola.h",
+      "mode": 420,
+      "mtime_ns": 1787667481737530337,
+      "bytes": 3692298,
+      "sha256": "1b56bf06bbb91f84829cdff09ff80349504b30dcaf99c1d4dac4fdd6c9d3858f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/examples/PlayMP3ToSPDIF/PlayMP3ToSPDIF.ino",
+      "mode": 420,
+      "mtime_ns": 1787667481701743380,
+      "bytes": 2459,
+      "sha256": "a13f77d0d0276f5e226cd54310a7bcf7b1dc17fa31395c17ba6e9f252fcf3c69"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/install-opus.sh",
+      "mode": 493,
+      "mtime_ns": 1787667481744157050,
+      "bytes": 4837,
+      "sha256": "d7a445fd244e50dfe68f92a8cb91916b42a989ed609d257afefcb251ecf2456d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/opus.config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481753614074,
+      "bytes": 7112,
+      "sha256": "1b0a757e6835e66c1f0807175614552c5d985fab4a7fe52914b48c0a9d1e22a0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/install-tsf.sh",
+      "mode": 493,
+      "mtime_ns": 1787667481753728241,
+      "bytes": 688,
+      "sha256": "73114532b03ec1642774551c83c0ed9f82bba44936d5ed98184e73a0d537412e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/midi-sources/furelise.mid",
+      "mode": 420,
+      "mtime_ns": 1787667481744417176,
+      "bytes": 11073,
+      "sha256": "34b6c1125c4572416c794dbb180d10fb8a42a97d4ed7233c4b18c547343c7a30"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/midi-sources/1mgm.sf2",
+      "mode": 420,
+      "mtime_ns": 1787667481753504364,
+      "bytes": 1090280,
+      "sha256": "de63e1a457fb64d11fbbfc9164a9be474c5625deb6841f7c8effecaa293bbe84"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/midi-sources/Scratch2010.sf2",
+      "mode": 420,
+      "mtime_ns": 1787667481746751359,
+      "bytes": 317732,
+      "sha256": "a9d587e1d633ae7df16eab4fe4081272709fad7adad83113ba0910eb0032cb08"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/midi-sources/venture.mid",
+      "mode": 420,
+      "mtime_ns": 1787667481744486385,
+      "bytes": 7637,
+      "sha256": "efe1c91780057dc7ad6f24af06d69ba3af5a7834c2fcf66865ddafc015654bf1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/lib/midi-sources/jm_mozdi.mid",
+      "mode": 420,
+      "mtime_ns": 1787667481744322009,
+      "bytes": 30962,
+      "sha256": "64057c69d422e8f8e89393aeb01499fa74f760e736817d480d11ee722c4dd114"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputFilterBiquad.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481756147758,
+      "bytes": 6622,
+      "sha256": "1b752b164fca2103a3230cefd197443cfeb01d4ff30b549ef3b8a82a2e831228"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorOpus.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481798948763,
+      "bytes": 8910,
+      "sha256": "abfd9f3073510fe9e39f65a3bbdae63d51aaad03578df7958c92e3563d221163"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputPDM.h",
+      "mode": 420,
+      "mtime_ns": 1787667481766939416,
+      "bytes": 1425,
+      "sha256": "4ff14b820ae85d0580c3727e40d18e83c0e95798789228bfd410c5a97508c798"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioLogger.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481766864707,
+      "bytes": 92,
+      "sha256": "688620d0af19a94d8642aa4ae9fc732188c9626730756c93dedbcb8fc1834d8b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorTalkie.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481754269495,
+      "bytes": 10423,
+      "sha256": "35a6c98e6dadbf0febd529d43a2a1b42520ccdd3f07e52c8b7cada8a196f2f74"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceBuffer.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481756235592,
+      "bytes": 5495,
+      "sha256": "7fc42eb1767d51b16611d2fb39c0648144effe73c06058920a5dcfa2ad7a8601"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/ESP8266Audio.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757019347,
+      "bytes": 1566,
+      "sha256": "3070a92b09dd2901eff9f616780d0ae5e39781191fd64d99f835d479f87b4686"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorRTTTL.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481766796748,
+      "bytes": 8708,
+      "sha256": "d237b75bed91d253c06a9953600b6a9665376dffd9fa1cf0a5b3dfe308804fa8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputULP.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772622039,
+      "bytes": 9657,
+      "sha256": "c3d96996f8d39dc722cea2499865081d13f2f54947801d0e310d68d75ac74ecf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceBuffer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481817163555,
+      "bytes": 1807,
+      "sha256": "34a30a8c82fbe2e84db15e9f7e6093fa86f24f566286ce1a0419386da9fd874c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputInternalDAC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481765958951,
+      "bytes": 4342,
+      "sha256": "f807bc6fde9169af0d966b75ffca0f89482dcab11b36a169a0128cb426c09c06"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorAAC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755684880,
+      "bytes": 1981,
+      "sha256": "15c3533040d0d9295955bb2a3fd9a85b5cba94e33083ff0081b602929c5cce9f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputPDM.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481762042257,
+      "bytes": 2870,
+      "sha256": "20e7c6ac2f97f7cf228da95ad445a5fa3270bfe4cf9a59ea499b8ac2a5ba3641"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSTDIO.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755919798,
+      "bytes": 1346,
+      "sha256": "5d9c324657188207ea16e412e44a414439b154d59c144ef36d01611d5be28a73"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputBuffer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754918416,
+      "bytes": 1424,
+      "sha256": "a1acd7412bf106430dcf8fc1207dbc165a38963be0cec647017950744b89afb4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputBuffer.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772680539,
+      "bytes": 2267,
+      "sha256": "70515beafc0f016a4d52cdd08239a1cc13b4552c5fc040232554ecbd9e2f3bbd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioStatus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481772216119,
+      "bytes": 2082,
+      "sha256": "194ac0b5fc9d4388aa1236048adfd820b3d8784a54c89a7d772d0013ed43843c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputFilterBiquad.h",
+      "mode": 420,
+      "mtime_ns": 1787667481817237973,
+      "bytes": 2214,
+      "sha256": "422a08ece4e26eb3cbebc9d8e04a3e097834b7ab0eaf8fef1dbed5af9948c65c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceFATFS.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773355044,
+      "bytes": 1915,
+      "sha256": "0290617be0e0ce9850c2368817c89738cfcdc08491a8b5fab35b048fbd7b2504"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSPIFFSWAV.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481755536837,
+      "bytes": 3534,
+      "sha256": "fa34d5103588ee0d2320e2921d57e031e022b90f9919ab32d36e4ab0474f967d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMIDI.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481766099160,
+      "bytes": 20489,
+      "sha256": "2a6275841379167666a982e849ba998f197305e347e5f12d84e5cb3c07605475"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSource.h",
+      "mode": 420,
+      "mtime_ns": 1787667481766471038,
+      "bytes": 2014,
+      "sha256": "cb26ff6ed524ec37542b277a75f952a3f888646205fa37d3c6db00c2cdbdd102"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceICYStream.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481773141126,
+      "bytes": 8413,
+      "sha256": "2c58fe6ae4617736f84f4da24db82ade550b18d56807b1edc0682c40979daddf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSPIFFS.h",
+      "mode": 420,
+      "mtime_ns": 1787667481766410412,
+      "bytes": 1391,
+      "sha256": "68b253980982be03262c014dd96f7a039d2ded56b77a94827319e267ed1c6e1b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorRTTTL.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755197626,
+      "bytes": 1909,
+      "sha256": "c4daad81636a0f573e931c491a3bd86d5472cc3c775c90f1dddb8b0af0454902"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileStream.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481817028054,
+      "bytes": 1249,
+      "sha256": "168c0071c34d7ea0c4714b6a2ae14c68e741cd16be7efdcad37eb996a652eca9"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputMixer.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481765732783,
+      "bytes": 5993,
+      "sha256": "691866f8322c84bec858e177fea79e19873b2e723ee5e76345313da31b0dfa48"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputULP.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756679345,
+      "bytes": 2475,
+      "sha256": "90e80de5e9c72ab69b0f44cb7c5373c805d10ecdf677ec3408214186294879cd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutput.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762195258,
+      "bytes": 2861,
+      "sha256": "dfcb7e63ae28d7c58a23bc8ee344feeba634a012a065b188f561052b11c76d7f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputI2S.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754846415,
+      "bytes": 3692,
+      "sha256": "6d69a583c1e6846b9f976b0c2c0c0a3b0292e179fe345a8e673b3d1ade0b8323"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputMixer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755125251,
+      "bytes": 2635,
+      "sha256": "de86a87245f74946dce347aa3886e36f841f83a5856cee0761264608af9dab24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGenerator.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755340461,
+      "bytes": 1843,
+      "sha256": "226cc961eb87ab27a9e678346e295457d81433bf162634d95948eabcd8c74737"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSTDIO.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772853499,
+      "bytes": 3470,
+      "sha256": "b4311c8b10814b28d916e8ab6a5442c1009f3c7e9956f30fdc2def75ff871a27"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorWAV.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481756610386,
+      "bytes": 10205,
+      "sha256": "a9f130d07a6f9a4c58f350084d3a9b491aa82dc4f8675756c0068c216301e695"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputI2SNoDAC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762119007,
+      "bytes": 1776,
+      "sha256": "05b2ff08119c6831603585678052d68b4c116fe04d10551e6f60ef09b51ebbd0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorWAV.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754367204,
+      "bytes": 1958,
+      "sha256": "4caf1915f7c4c5d823a8a9ddaa65babf136ee52f77b42f411af99c355fa6fd52"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceHTTPStream.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481817327848,
+      "bytes": 4320,
+      "sha256": "0f29ef15e85c76f0a2bca09aeba1e903fe8f0613dfe5f6ae9f318bfb96a742db"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/spiram-fast.h",
+      "mode": 420,
+      "mtime_ns": 1787667481766706748,
+      "bytes": 11588,
+      "sha256": "250ea0cf06637fe2f96893a542d2738fa98584e280d1f94691218fa1f9e3d378"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceFS.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481766339454,
+      "bytes": 1713,
+      "sha256": "19241040d4740c5051b8b7100d970c48a774807fe0c7ff10756b373eb4a99c77"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileStream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756384593,
+      "bytes": 1410,
+      "sha256": "8862f3a55ff22520a29a07e282ea0af9481ec1f1953270949c3850a5b3dcf505"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceID3.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481793552143,
+      "bytes": 9197,
+      "sha256": "9b43aa615a56d9deab7e51f0bbc4537d1f918852e4f8b2a2a1bb85b980ef481c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputPWM.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762261092,
+      "bytes": 1615,
+      "sha256": "230d27fee4ec42700819fbd5aae99ca924a927fb85c9b6e4444d771fd13daa4b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceICYStream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481793678393,
+      "bytes": 1339,
+      "sha256": "d3da7aef2b1d162a0bfd173bb5eb0ca77c6f3ec57aa8bcedc9e168770a97a3ef"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputPWM.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481773217585,
+      "bytes": 2618,
+      "sha256": "4629ae8f84fabbe2923d94ed2782fc9c0dc577fa701b6140fc65c3db1faa6e35"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSD.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481756521885,
+      "bytes": 1931,
+      "sha256": "f18808c8dc045caf75af19d671c80eb17233ec5890ee8c53645d0ac57b18e0b1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMP3.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756952638,
+      "bytes": 2931,
+      "sha256": "4358af265ec943357ff3c920553787765300fe21c4638ddb22e0aa8df642dddb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputFilterDecimate.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755989465,
+      "bytes": 1551,
+      "sha256": "94ae8df6e7e14bdcb3669109efa6025811d3102a9004a59a810072c0cb81ae30"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMP3a.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481816878137,
+      "bytes": 4923,
+      "sha256": "768658410d08d98555892ebcd07f7748a3c20b51238ec45e2eec84a6a2de09e0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceFunction.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755617712,
+      "bytes": 3789,
+      "sha256": "4e711b6b3e77dd669fb7cae74cb1bf17f44c5ebc65c71cc1378429a49728da27"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceID3.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756062424,
+      "bytes": 1400,
+      "sha256": "2ffce8b80cdb7a71b0bf2de1e55c859ab041d8c87de0b483d8da8fcdfda9b5a7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMP3.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481755040792,
+      "bytes": 13822,
+      "sha256": "94856460dc581f7258e05a16bcf87e47be7d02a810a714e647f9abbf08589e4e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceFS.h",
+      "mode": 420,
+      "mtime_ns": 1787667481765808575,
+      "bytes": 1633,
+      "sha256": "bac1b3f3008c62a21c5a43ff965d24d7038a113e885088928f18f548b6cb9226"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceHTTPStream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481793620810,
+      "bytes": 2223,
+      "sha256": "63a101494c93b31f3b33fe54f0323a5fe0d0e8e62a539128c5925a32cf59ae20"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorFLAC.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481754656039,
+      "bytes": 8362,
+      "sha256": "3fb5f98190a84f30869466d73b5ecd5b3476fa63d5afd05fa09b03db5ed0bc33"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourcePROGMEM.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481755849506,
+      "bytes": 2531,
+      "sha256": "9dc7763a8c3b902d664507dfa25963ceaff0717e01d7c445f942b474c9bfcd34"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSTDIO.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773284002,
+      "bytes": 1642,
+      "sha256": "d299d8178931af20ab21076a8a94e13d6a8eeb0fe940692dd98498b084cf70a2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorTalkie.h",
+      "mode": 420,
+      "mtime_ns": 1787667481765642740,
+      "bytes": 2122,
+      "sha256": "666c7a63b814ad5a0adeddc3ff2fe6395647ef6199e87c8e9b5f54c8f41d3262"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputNull.h",
+      "mode": 420,
+      "mtime_ns": 1787667481755271669,
+      "bytes": 1723,
+      "sha256": "f891f1d129f12fe1f9591ccfc288aebb7bf0371012e0bea12c2727cc4ea8edd2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/ESP8266AudioVer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756883596,
+      "bytes": 144,
+      "sha256": "5517d0f42a26856c1cc766c96c0167b4fc9c018a14c9cc15a7a613d8115773e4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputFilterDecimate.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481755758713,
+      "bytes": 3413,
+      "sha256": "abfee880fc096c28c45d2f2ff3321a1676200f67d509ec9fd6545d8d1e16ea54"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorFLAC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481816967179,
+      "bytes": 4393,
+      "sha256": "53460414c3b728f21807f8b9579fedae9776830a097a10a36ea6ded81594be68"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSTDIO.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481754493705,
+      "bytes": 2385,
+      "sha256": "ec9f822e20249a18fce153183a5e9bd35aa1380c456fea986d3ce595f076cde5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSerialWAV.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481817098263,
+      "bytes": 2452,
+      "sha256": "2e5b2da171684e7ea797eb9ff63d41d92d6d50356a4c67ef7f10cbdd284b46d8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMP3a.h",
+      "mode": 420,
+      "mtime_ns": 1787667481766534497,
+      "bytes": 1823,
+      "sha256": "dedcbbc141a51407fa5c49dc57b906b60b282e26379b6a2bf600269e6fcd090b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceLittleFS.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754426996,
+      "bytes": 1237,
+      "sha256": "b022a37bf279724932d5712845718c854a37566e3ff51f8bb456d9d8b1fdbb9d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSPDIF.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481755450128,
+      "bytes": 10478,
+      "sha256": "2f632735cb8ba3acdea52833227f333e92e61f85de3928a8ed41f24eb94e0d7b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioLogger.h",
+      "mode": 420,
+      "mtime_ns": 1787667481772791623,
+      "bytes": 389,
+      "sha256": "f94f13f26da96b05cf7ffffca2ff7e6c3534db04ee4454e57be1406e9a4a4907"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMOD.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772517705,
+      "bytes": 34688,
+      "sha256": "0f7378b413cf47c9186fdcb45fbf5320b33ffd281347acf155b512337475be6a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMIDI.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757176223,
+      "bytes": 6543,
+      "sha256": "39ca03e9b4e3a3b6f3f7a7274608984bb9857f4e7d9f2577b69511a461a0ba27"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSerialWAV.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754564539,
+      "bytes": 1167,
+      "sha256": "d13fa40cec761d4895cc50028a58bec9fe0cb34614cbfe8c083f1e77876dd31b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourcePROGMEM.h",
+      "mode": 420,
+      "mtime_ns": 1787667481765554281,
+      "bytes": 1654,
+      "sha256": "20ae16a0b6a6c8ad037ed88271829492de320986598c631092c6e8bed22ecff3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputI2S.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772361704,
+      "bytes": 8762,
+      "sha256": "bb1cf7c2a0f1d1948ac68dba35d56cd4a897aad2c37e4d9ce1324d3eefd802fb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorAAC.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481766612205,
+      "bytes": 6305,
+      "sha256": "681db7fe073f01896f841d39138df9d6218085ef39b8240305e8b87a6ea15d33"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSD.h",
+      "mode": 420,
+      "mtime_ns": 1787667481772273703,
+      "bytes": 1425,
+      "sha256": "594c071ca073d98d725b7aea9485ea2ef858bb5467645f3b48fa55aa2235089e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSPIFFSWAV.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756826096,
+      "bytes": 1355,
+      "sha256": "7ed6958f705d85faa88f47e6dc18cca83562e0da2242e89265c7bb9ee027b83b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceFunction.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772743665,
+      "bytes": 4800,
+      "sha256": "7ebb7b23afa1dc3e46642ab49bc7d3a1722a1726818b3dc909eb2951ca6d48b5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorMOD.h",
+      "mode": 420,
+      "mtime_ns": 1787667481754751790,
+      "bytes": 6246,
+      "sha256": "66c5e5e043c75dc6195fe3e92e098d311ea01319109b11070bf02d9dc0716571"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSPIRAMBuffer.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481765477698,
+      "bytes": 5044,
+      "sha256": "042118b9063d90373dd2e54e0e11a649bf349526752ab83aca2266755c09fc75"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputSPDIF.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756750137,
+      "bytes": 3053,
+      "sha256": "483cbf29c420e4624f96fafb211804930cbe94e3cb88d23df30c0afe270cc0ab"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioGeneratorOpus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481756456593,
+      "bytes": 1954,
+      "sha256": "5195c7af21b119fe4a10d7449b4592bec7af29483aaaf64970ab0902f1bbe879"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioFileSourceSPIRAMBuffer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757087389,
+      "bytes": 1916,
+      "sha256": "b02379ea40a28507f577152c81568bdd32516d61f37898f6a4f276fb010bd1fb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/AudioOutputI2SNoDAC.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481757282974,
+      "bytes": 4614,
+      "sha256": "6b698e2493e057ad3b7bcb2bcd3925480da1c3d1cc6d78b0ff971449e25fb71f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/driver/SinglePinI2SDriver.cpp",
+      "mode": 420,
+      "mtime_ns": 1787667481772967333,
+      "bytes": 8769,
+      "sha256": "fc2556653fe3b3fde74a1ce3c6461ecf05a1e6f2f8eb78f999db2242beb124b1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/driver/SinglePinI2SDriver.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773042375,
+      "bytes": 2702,
+      "sha256": "62fa8ad2a038eb4895dda9dd4869e1a1d51c289ae5f1373ca86d59c81d4611f3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/COPYING.LGPL",
+      "mode": 420,
+      "mtime_ns": 1787667481798568552,
+      "bytes": 26436,
+      "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/COPYING.Xiph",
+      "mode": 420,
+      "mtime_ns": 1787667481797775463,
+      "bytes": 1509,
+      "sha256": "fa27cb11f13f97b0c5f3ff363b1e2610c6efe87ed175779cb2a78e44eb19d34c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/memory.c",
+      "mode": 420,
+      "mtime_ns": 1787667481795864742,
+      "bytes": 7254,
+      "sha256": "e22d9534feb1e1ae4bcfe5ea0e621052b3482742295c03f56f4ac6cabe28087c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/cpu.c",
+      "mode": 420,
+      "mtime_ns": 1787667481798664511,
+      "bytes": 10336,
+      "sha256": "fd7adb1a7f70affe8a23cf64baf140ddc041f0ef931cbb586df0ce92b002be0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481798320592,
+      "bytes": 6584,
+      "sha256": "f73c317d9a73b875a5383cc8275107045b296f745b31e3ae42f77832b545d797"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/AUTHORS",
+      "mode": 420,
+      "mtime_ns": 1787667481797831130,
+      "bytes": 2155,
+      "sha256": "a94c7269d91073b1e1675dd2006481dee1a9cd1d81e8f7ac3e735f28ef31daec"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/format.c",
+      "mode": 420,
+      "mtime_ns": 1787667481796081702,
+      "bytes": 23730,
+      "sha256": "698a5dfe3d07f2f592c6c61a1f0054a44f0cb73958d77031147fddc7efa138c2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/stream_decoder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481797575629,
+      "bytes": 153799,
+      "sha256": "6fc3ff498e0b8130d00fdf7f34c0e9044292c05dec8de5556e6b8829718f36d6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/bitmath.c",
+      "mode": 420,
+      "mtime_ns": 1787667481798862054,
+      "bytes": 2465,
+      "sha256": "ea65453b2857139ffb299796ea8bd6f67fd23579a397bce1ee0311b5782e6c70"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/README.ESP8266",
+      "mode": 420,
+      "mtime_ns": 1787667481798242758,
+      "bytes": 307,
+      "sha256": "13cd37108ec8fb629097a21b5dcd5a0de3e4c9ac8c92639cdb715cd411995e7d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/bitreader.c",
+      "mode": 420,
+      "mtime_ns": 1787667481793875770,
+      "bytes": 38919,
+      "sha256": "6a5081e7eb288bbd2da1ba77cef09089e013ecb88114084bfd0bddc82c81917c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/README",
+      "mode": 420,
+      "mtime_ns": 1787667481795629949,
+      "bytes": 10342,
+      "sha256": "ce9c183794f0ab9696b6694777ef8a47adb62ee6169cdf3231903a1d8425d584"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/COPYING.GPL",
+      "mode": 420,
+      "mtime_ns": 1787667481797718630,
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/fixed.c",
+      "mode": 420,
+      "mtime_ns": 1787667481797182626,
+      "bytes": 16560,
+      "sha256": "1c0aa6ea159405ef3a395d61676f7fc1b4e5c89326f6ed1e92849b59f31fc3b0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/float.c",
+      "mode": 420,
+      "mtime_ns": 1787667481798187716,
+      "bytes": 10594,
+      "sha256": "c8f0d912ab4103e23d1d8bd7fbb54a3f1a624874af1c13289384b53bfc754d94"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/md5.c",
+      "mode": 420,
+      "mtime_ns": 1787667481795962993,
+      "bytes": 18862,
+      "sha256": "ec0ddf75fc9ca1ab46407310d76bffdb2cba1e44b9e88f6fe0e604672bb234be"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/crc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481793957395,
+      "bytes": 6955,
+      "sha256": "1f737f00275b2224d22a5eba26934b9c6782468f0a46c47735d3ebb0a51ea4b0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/COPYING.FDL",
+      "mode": 420,
+      "mtime_ns": 1787667481798799596,
+      "bytes": 20403,
+      "sha256": "f45cc81b400a048b56c9edbd4c3317f7a8958463dfd55aa96f268ecfd6baa12c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/lpc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481795771283,
+      "bytes": 62351,
+      "sha256": "b2cd949f1a3d34b35abb7dc3e6c088fe351901c2fe65c02fe926516f14be885c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/window.c",
+      "mode": 420,
+      "mtime_ns": 1787667481798401759,
+      "bytes": 9805,
+      "sha256": "924e0a9c8b359063e3d5e92438e4563722738790d7a5e02eccaa340553b5dae3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/export.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794827776,
+      "bytes": 3208,
+      "sha256": "98a28ac381996b72fd7da197d26e08cbd6c207cbcdd0529f7917e52d72d13568"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/ordinals.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794763901,
+      "bytes": 2708,
+      "sha256": "177a0c8885c91f93beb28ebbac294d7e48a31ef47485802289fb353f1fe74cc2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/metadata.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794694817,
+      "bytes": 99571,
+      "sha256": "574ce13abb8d88ee6194ff690f39299dea41b5685d3937ebf99e6791b683967d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/format.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794143563,
+      "bytes": 41282,
+      "sha256": "7fc663bb9d149ffb212897652b2a0df4a4eb99d17a8a679e5bd10ba3e6ae27a8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/stream_decoder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794368106,
+      "bytes": 71277,
+      "sha256": "8d8fe325226b703bab62d0c8223bc1ed060a0bd8882b8d4fca5cab0d729e9fbd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/assert.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794433982,
+      "bytes": 2016,
+      "sha256": "fb7cf65a83dee4fa24f331ad801876711d7863e6d2017f6ec24c042bf63632e6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/FLAC/callback.h",
+      "mode": 420,
+      "mtime_ns": 1787667481794899027,
+      "bytes": 7240,
+      "sha256": "90081e6c192b0f8d079923f067741ba0f0ee992d19ec64db0aff9ef95b388797"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/float.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796726748,
+      "bytes": 3637,
+      "sha256": "494404dab4112db2dd94dfaf00c95a3e34a6e2a88f9388bec6164ce423973342"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/fixed.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796981958,
+      "bytes": 5312,
+      "sha256": "28b510f2c60ea507afa03508fd3f91f28b91aca9f4182bb43f1212df1e26c508"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/crc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796182036,
+      "bytes": 2763,
+      "sha256": "99ead0370f581ea29b0a01668013e708cabb2b458ef9d9082cdf27275584b2b5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/md5.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796814707,
+      "bytes": 1677,
+      "sha256": "090685a933743c2cfb4973ee9b9c7cb08943ab53034003ce47a18efb92a6894b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/window.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796590330,
+      "bytes": 3561,
+      "sha256": "cfbf97e8cfd9252d054b26ccc39a27d2e48be25280d62a69e21f41894dffe011"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/metadata.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796521288,
+      "bytes": 2126,
+      "sha256": "edffcbea3a4e59563724734980ec4a74b61e5b8b8ced02ea08d8681dc137af76"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/lpc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481797090167,
+      "bytes": 15559,
+      "sha256": "59b9e6b9e94c1308df686670ac90c6edd2f42c255ad030c17154cdfaa42313a7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/macros.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796298120,
+      "bytes": 2669,
+      "sha256": "d35939b5d32352affeb645b1c3c4c99a8b0670aef190b6cb940be986a77b6dc6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/cpu.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796370245,
+      "bytes": 5670,
+      "sha256": "9d61a09f523bcd656e822b993b6e9d3e3c42a20a138a3dfbc62c1f492971ab7d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/memory.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796657997,
+      "bytes": 2829,
+      "sha256": "5f180ecab2d66e97bf393652a887f9897950469ecd237b8ec7e7c719247beee7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/format.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796241370,
+      "bytes": 2542,
+      "sha256": "b835fd1c619f440f8273469e4310ed9d1fec3d1274cad4f26fa21cb9bc2d42d7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/bitreader.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796444663,
+      "bytes": 4583,
+      "sha256": "677ca4c166bd4ab9426eb2257ee2a840bb4cf6327010f44deeed4025dfd06d0f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/private/bitmath.h",
+      "mode": 420,
+      "mtime_ns": 1787667481796906166,
+      "bytes": 7172,
+      "sha256": "cb347b15759d0d9874492a96695071e81e758aff01b26a09a9c83c4db32c54e9"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/protected/stream_encoder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481798096091,
+      "bytes": 4078,
+      "sha256": "bf9fdb7a27b5d4992235d1f9c02bb2bc82d570138b08480a62d388c8800c57bd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/protected/all.h",
+      "mode": 420,
+      "mtime_ns": 1787667481798012007,
+      "bytes": 1784,
+      "sha256": "b317e51bf3c1abae62bb2269266cd68b0094f6637c68ff1bf4c0a9fb72905fdc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/protected/stream_decoder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481797945756,
+      "bytes": 2570,
+      "sha256": "65f1fc26d380503d87033fe7de7d8bbc2a40fb76dbb3b64917136a8108131271"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/safe_str.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795217946,
+      "bytes": 2565,
+      "sha256": "031b3093aa8993b09913cee74e475202e53ecf14f6fa78e150e9be775216eaec"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/private.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795090820,
+      "bytes": 2400,
+      "sha256": "de5d575f15c18d7ca66121f3fc1227ce5dc43181bca044a8d6a8d210d047dc36"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/getopt.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795526781,
+      "bytes": 7255,
+      "sha256": "4363846637f103435d2a3a04ecb0d1320e9cd4b864587e1607e44cdbca73a243"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/macros.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795152570,
+      "bytes": 2070,
+      "sha256": "70d058ba6eed29d9df6f63786d2171c3ae8383317d11c7f560862fd7d95cab3c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/compat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795017694,
+      "bytes": 6160,
+      "sha256": "2e736d03333b52c54b0bf692d1f1401adbb1bb07df716a9eea3ff45fb4927071"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/endswap.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795359238,
+      "bytes": 2959,
+      "sha256": "873a796a623db6426a7acbb4d19a385ac3948899289353360058e0fcedacc778"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/alloc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795291988,
+      "bytes": 6843,
+      "sha256": "d1a831857e867d4247911dcf43da677fa4952259f5c9a861460cf4cafe0468c7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libflac/share/utf8.h",
+      "mode": 420,
+      "mtime_ns": 1787667481795430781,
+      "bytes": 816,
+      "sha256": "104ca6bfdbf3e2275328db30727acacda2b5b4da0423139fc042ffa34a47be1d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/bitstream.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763521017,
+      "bytes": 15911,
+      "sha256": "f46c93411eb6655f2a56e4ab08f07c8759627d1025b522b935c117a821892313"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/dqchan.c",
+      "mode": 420,
+      "mtime_ns": 1787667481765398489,
+      "bytes": 13602,
+      "sha256": "5cf9f0cf20ed570b63cf325f42a83d94ccad0d002a29d4b6708aa4ba2fdd5767"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/mp3tabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763295807,
+      "bytes": 7667,
+      "sha256": "5adb58c6c89def6456326e330532ceabb1c47243997440a1af2c9ead6ba606e3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/assembly.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762404385,
+      "bytes": 9193,
+      "sha256": "104b735cbaca4b7fc39e5d804dba4017142bfdc193d299a4447d3ad763faaa35"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/imdct.c",
+      "mode": 420,
+      "mtime_ns": 1787667481762718137,
+      "bytes": 30568,
+      "sha256": "ac539f2d2bb66af65fe480e27060d39e759adfbe09ee7349c17d0a75ae327427"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/hufftabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481764406523,
+      "bytes": 42952,
+      "sha256": "468b2d25152abe74e49c6786c8c7bdd72363b02e774f6426040060a69014e075"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/RCSL.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481763955437,
+      "bytes": 44008,
+      "sha256": "090ea4989fa8d85af6b2ef1b1c8a12749ec83f44333eb17522b8bca17953b5ef"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/player.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762554052,
+      "bytes": 261,
+      "sha256": "c2f1be4eb390257c36252d4d31fe5a619779944b34da33c9bc85f65f08e431ca"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/dequant.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763378475,
+      "bytes": 7177,
+      "sha256": "eb7cc3e2e949e65f60de3517b8395e08708e8ae0debe9973782718df3ee41e50"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/mp3dec.c",
+      "mode": 420,
+      "mtime_ns": 1787667481765275071,
+      "bytes": 18616,
+      "sha256": "7774d84d2386d00fa547012dec8512effca5ffee7cbcffaa25a71e815fd25558"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/stproc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481764080688,
+      "bytes": 11640,
+      "sha256": "461441ed3f6bc80c977d66976f02beb89ff67a1d252c5a87e2f2129f9f8d7386"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/huffman.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763130515,
+      "bytes": 20255,
+      "sha256": "03c04d052289a804ed304dbbf2152968219027bbc476087c26cbfa3b06af6c3f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/buffers.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763218474,
+      "bytes": 6381,
+      "sha256": "a5fde1d4306bd2d4fb7c244182e0a7b101a7facd1bfcd1d4f00dc04f60de25ae"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/mpadecobjfixpt.h",
+      "mode": 420,
+      "mtime_ns": 1787667481764670859,
+      "bytes": 4744,
+      "sha256": "6a7b5d0de86481ce597dd81cde3fcc255b04c85ae9c7afc95eb9a68d00f4a11a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/statname.h",
+      "mode": 420,
+      "mtime_ns": 1787667481763006680,
+      "bytes": 3541,
+      "sha256": "6ad38076f475ee510fa84d716cefecacf7a0a88fee87d540349ae12a0d6dd261"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/dct32.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763631226,
+      "bytes": 10959,
+      "sha256": "23591a6aad438311467587b4a5872d727505e084a28fb858be554efa5661687f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/RPSL.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481765159279,
+      "bytes": 30146,
+      "sha256": "2333af002fd705cc1d78b8a7221e7e987a5d235337a9db54edccd60753fca287"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/scalfact.c",
+      "mode": 420,
+      "mtime_ns": 1787667481764976569,
+      "bytes": 15485,
+      "sha256": "b1b01bb29940c101a22e124ff1e7b6eb1750782b5c8e1f024073dc68b4bb921d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/polyphase.c",
+      "mode": 420,
+      "mtime_ns": 1787667481763718852,
+      "bytes": 9593,
+      "sha256": "12b71e5d520489ee47b292171f18c121e451eb1012c82ccc0c3fff6872a708ff"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/mp3common.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762492552,
+      "bytes": 4468,
+      "sha256": "1ca6f4be2f265e9a5eaa51a5b890aaf18a056320c6aa97ed43a5aecaf24c1ab5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/subband.c",
+      "mode": 420,
+      "mtime_ns": 1787667481762927263,
+      "bytes": 4051,
+      "sha256": "3fad50376b32f619abfe0666c1fd86639df4c1c71eeab34f8f68b9e2890e3673"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/trigtabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481764220814,
+      "bytes": 15305,
+      "sha256": "926cf112abb84e97c2ae006bae9b8e2cc52a443bc3fcbb11011684dc60cff99f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/LICENSE.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481764755609,
+      "bytes": 1551,
+      "sha256": "86cd65f6dd725044f6cd23e8ddab1dd447722d58b74bc6b9a3a13088fa8b44fa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/coder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481762844846,
+      "bytes": 11707,
+      "sha256": "f9ce0e967b9bc3d8f44b46efd447b13fff37f2d32437aef146796a085573267f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-mp3/mp3dec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481764850610,
+      "bytes": 4376,
+      "sha256": "d0369e64003ce003d964c0c551aaf0b5902ab8a241f39cdcbb2fc88b9050af3a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/LICENSE",
+      "mode": 420,
+      "mtime_ns": 1787667481816606468,
+      "bytes": 1155,
+      "sha256": "ef10cb839de73fb6d5d32ea7151979e87809a6df70dc7e7ee8457ae1c9e7aa7e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/README.ESP8266Audio.md",
+      "mode": 420,
+      "mtime_ns": 1787667481816667927,
+      "bytes": 1627,
+      "sha256": "7f8a7a98dee2c30f4ede8cac23033f88a2ecdb62ce82498d11f6cc72d8af9685"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/scratch2010.h",
+      "mode": 420,
+      "mtime_ns": 1787667481816528593,
+      "bytes": 1176032,
+      "sha256": "b60a6469d4f8a8c41fa779ed96f9708c473ba911c2cf79e00c65445e09e99f6b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/README.md",
+      "mode": 420,
+      "mtime_ns": 1787667481799063806,
+      "bytes": 1363,
+      "sha256": "60ce2a6e0f51a5fd47413e65d18f308ba9708046fa3f4ac094fc4935794911b4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/1mgm.h",
+      "mode": 420,
+      "mtime_ns": 1787667481812589233,
+      "bytes": 3924184,
+      "sha256": "2d1f70945ca951518b7a519f2b2b7dc860a22d7f5929ce265cb8cd645cf84b4d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/fastpow.h",
+      "mode": 420,
+      "mtime_ns": 1787667481812752401,
+      "bytes": 3478,
+      "sha256": "df2022d47358beff434296a187ed01fe8e41063609c8e0abb008967cdbb7c154"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/cast.h",
+      "mode": 420,
+      "mtime_ns": 1787667481816794594,
+      "bytes": 2998,
+      "sha256": "f6399c2b62dfa22a71e234ef7496f9c9ffa9f35c8c41849bbbbe52d1733a3585"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/tsf.h",
+      "mode": 420,
+      "mtime_ns": 1787667481813126820,
+      "bytes": 115505,
+      "sha256": "60d67a3583e61de4a6f1ee5084c4f08a3c8b322ad6c19b56466edca9c62616f7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/fastexp.h",
+      "mode": 420,
+      "mtime_ns": 1787667481813199654,
+      "bytes": 5191,
+      "sha256": "8f303ee3250dfd0a6f2f12ade2c5cfab832d11b59f2996c6f8d16845396e032b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/README.fastapprox",
+      "mode": 420,
+      "mtime_ns": 1787667481813251237,
+      "bytes": 94,
+      "sha256": "8bf1c70ccf4db12dfd065c9d6f2fa9df640803ae840964f58b05182ce00a5035"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libtinysoundfont/fastlog.h",
+      "mode": 420,
+      "mtime_ns": 1787667481816733303,
+      "bytes": 5062,
+      "sha256": "211855ece15ca8ae5e1c6c41d2731dcf5c157db224161c91669f630191fd7a73"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbr.c",
+      "mode": 420,
+      "mtime_ns": 1787667481761525878,
+      "bytes": 15964,
+      "sha256": "321ae0cc0d3d3d2e4b724eef43ac8492552143a6324b250ea38b0394f18bd813"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrqmf.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758996444,
+      "bytes": 21133,
+      "sha256": "56cfb0cd0bd2dac2e32ec4a77bff9135aad7ca670ad8c0eda9c95dd59cd92b17"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/decelmnt.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758643817,
+      "bytes": 14922,
+      "sha256": "0b1cecce524d75ac9d4ebd991693373a5802f3edef3af64bdad1a5fa00d68ad8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/bitstream.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760431996,
+      "bytes": 9716,
+      "sha256": "b66a7f7dc777882e6c730188198d438be2b685f6cee10daa82d5d1d8f37810d2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrhfadj.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758521191,
+      "bytes": 36594,
+      "sha256": "d63824e433cd22ecaecfec825747313b1f44e18c09738e8bee7d38ecbaaa4a00"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/huffmanaac.c",
+      "mode": 420,
+      "mtime_ns": 1787667481761873464,
+      "bytes": 16238,
+      "sha256": "4b17675f432bc175493c5704a09e4420ddeba14be4454852f79f5ba4010c28cc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrhfgen.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760687081,
+      "bytes": 24611,
+      "sha256": "0aa0787edc4814e061e4836caabf73b0771bf9ea3e9772ac6a18c55a0401e4af"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/dct4.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759357197,
+      "bytes": 11660,
+      "sha256": "2e9e0085a6b47eb65917097c1b6a1ebf55c086b5ba8807725137bf2bb54e8a71"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/assembly.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757811519,
+      "bytes": 15798,
+      "sha256": "5a185ddc0e75046e3b3a501a931817d9f00fe3e754ef707309a390148378ec29"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrside.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759824617,
+      "bytes": 22441,
+      "sha256": "bd1c105a8845d45844d18c68180597ee7d89badddc019421341ca0f3b16c3f0d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/imdct.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758755692,
+      "bytes": 22143,
+      "sha256": "f9f801be7ca9a12cc71c0676a424bf337601934d9d0a458af5949051d39cfa42"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/hufftabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481761395711,
+      "bytes": 15009,
+      "sha256": "ccdbd98b85e3a04cf3037268fad8c332bb2cb5c2bc10a515c773ddce60c1c69b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/filefmt.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758214064,
+      "bytes": 17957,
+      "sha256": "2f7dbcd6830c39d12638f8068fde782f55c6bd414e8ad843bcc5b8e1c6abc728"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrmath.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759532240,
+      "bytes": 6417,
+      "sha256": "cbd765c8311f7aabcdb913ec1ac96081345df9f50cbc37d776fe02471bb7945f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrfreq.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759973201,
+      "bytes": 21914,
+      "sha256": "52c46db81528c19b859f73d01467dc3aa637578b29b197ecde9a9f644fe4c1f7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrimdct.c",
+      "mode": 420,
+      "mtime_ns": 1787667481757442434,
+      "bytes": 14873,
+      "sha256": "bb378a02e113c32ade80d7a339af7b62158c098b58fb806be1c2fd40345c29aa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/noiseless.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758864485,
+      "bytes": 18417,
+      "sha256": "79e33330b0da60867534ab3815ab3f6cd037b862b3853d2e47cb23400dd41be8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/aacdec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481761743713,
+      "bytes": 5826,
+      "sha256": "17e120ccca644d46f147597f60f9394cec74f6803874a4efe6f50f456501cf3e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/pns.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758001729,
+      "bytes": 13542,
+      "sha256": "fd050da40cac35b2ca6e5bfbf51da865faf337ae526bf83147ade2dc65922872"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrfft.c",
+      "mode": 420,
+      "mtime_ns": 1787667481758102480,
+      "bytes": 10824,
+      "sha256": "9f33a9a7e7ae09a42d8f4827bfff6d1078c912d7897a80ea333618e81594c7c7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrtabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760197078,
+      "bytes": 34301,
+      "sha256": "4db131e22cc2167b5459328027e2d737dc0f121b0c808d3697e8f113c2f2b3cc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/dequant.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760332162,
+      "bytes": 13934,
+      "sha256": "53c13a1a6522a507d5e1ea0fd775a192b42a96c44206b278f9422fc02373a47b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/aaccommon.h",
+      "mode": 420,
+      "mtime_ns": 1787667481758307439,
+      "bytes": 7211,
+      "sha256": "a90346159de4e87d23d5bebb7cd5bda19293fb02d3eeaffee0d45a05a3966a97"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/tns.c",
+      "mode": 420,
+      "mtime_ns": 1787667481761639921,
+      "bytes": 11091,
+      "sha256": "6f07ab8f2966a5a23ae1753415fce66b220ee227ceade81b20ea9e5cf9172a54"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/stproc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760528038,
+      "bytes": 9234,
+      "sha256": "bb7fde46993cb4a21813bd61061c3d77d1650321142c1761e5baa91b6074adf2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/buffers.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759702783,
+      "bytes": 5244,
+      "sha256": "96381cb3e3eb1fd101b951e7d61c57dbad0747b9c0e81d906d1b38ff79ba2fe3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/aactabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759619490,
+      "bytes": 7104,
+      "sha256": "aade1c340676343bd627fdd1deb8292c12c439ac2fe96c77ce589910e72db107"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/bitstream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757882103,
+      "bytes": 3048,
+      "sha256": "52fbbad45bb7ff3cef4e3b67c1a247168514923487b3f70febdcd865f27ab439"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/statname.h",
+      "mode": 420,
+      "mtime_ns": 1787667481759437364,
+      "bytes": 4726,
+      "sha256": "0ab641c29d829fd87f72d7f6bc26faec5d8d00ce998ca29e5d5356da658aa406"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbr.h",
+      "mode": 420,
+      "mtime_ns": 1787667481757568101,
+      "bytes": 14614,
+      "sha256": "a72551d3320f5171c9f5f8453180eac37929f949b4bbd63d05b21454a8b0b022"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/fft.c",
+      "mode": 420,
+      "mtime_ns": 1787667481760811290,
+      "bytes": 13356,
+      "sha256": "70bb5a3d32d647931954223a6fbe796657c1a0675edac9dc77bc2cafe45cb558"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/sbrhuff.c",
+      "mode": 420,
+      "mtime_ns": 1787667481757689310,
+      "bytes": 20396,
+      "sha256": "4bcf1ed9cb173d2aa59d1428283fffbe63616f3b221cbd14647d59684633aa71"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/readme.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481761969382,
+      "bytes": 5590,
+      "sha256": "d6bd4073d25e8a0cb742aa386e37ff266c4e616ddf7b64342c51d5eeceed0bb2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/aacdec.c",
+      "mode": 420,
+      "mtime_ns": 1787667481759247446,
+      "bytes": 16697,
+      "sha256": "0a5fe4ab8214c50bd9e733049e1b98a195fe964a0a747b1ecf4d12049b269745"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/trigtabs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481761251793,
+      "bytes": 77500,
+      "sha256": "ffbb843c9711523a36dc9b4774d3cd7f9e8415051fdcbee235aec84b3c63316a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libhelix-aac/coder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481759110403,
+      "bytes": 17575,
+      "sha256": "f303590f1e0078906d7f77362b39f7bfe54af054b570a8423c8e2ee5d853118e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/AUTHORS",
+      "mode": 420,
+      "mtime_ns": 1787667481786603552,
+      "bytes": 239,
+      "sha256": "f9fd849e652219ce98e008303370b352d37663d0ffb27b8dc514ad93c9c7438b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/README",
+      "mode": 420,
+      "mtime_ns": 1787667481774524302,
+      "bytes": 7198,
+      "sha256": "9bdf02594da8c33af8b7bdb7a2ac98f6fdc6abc71d5fb198e7b186286a681dca"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/COPYING",
+      "mode": 420,
+      "mtime_ns": 1787667481786552844,
+      "bytes": 1945,
+      "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/LICENSE_PLEASE_READ.txt",
+      "mode": 420,
+      "mtime_ns": 1787667481793317224,
+      "bytes": 703,
+      "sha256": "7efb4989e0cd1b256229bdf2f09300c5d14e35db0e7476bfb87fac243498273d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/celt_lpc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790161369,
+      "bytes": 2226,
+      "sha256": "02f9b93d364d80c0a2cf41593b0b249b5dd82eabe543cbf439dfeb5c7ceeb8fe"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481789785533,
+      "bytes": 29,
+      "sha256": "4f0d27bf1c04b6b55f82559ddf3fb59a1b1f390d5a5b1d09efe5dd254731a4dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/cpu_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790217953,
+      "bytes": 2434,
+      "sha256": "02bf67720c974a87fa96aad556c4847acc3370ecd16a95170193724197bc9c0e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/os_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791772422,
+      "bytes": 3292,
+      "sha256": "b22f66390f3e1670a346ddb935eb6a7bb84133a7bb549ac629fef80bebafdf46"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/mfrngcod.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790968541,
+      "bytes": 2232,
+      "sha256": "5974c2341889a1c2e9775c2a21b3a55d4cbc1ebef90fe4412789aca4f4a19504"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/kiss_fft.c",
+      "mode": 420,
+      "mtime_ns": 1787667481789520156,
+      "bytes": 16998,
+      "sha256": "804be3af544474b15ebf59e4378533be94aa751c86357666ba21f5544b4c7c67"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/stack_alloc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791536004,
+      "bytes": 5997,
+      "sha256": "70faa3261314c8b8fa74ad226f9d403251ee10b1f37a8fd630141d06853b921d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/mathops.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791121584,
+      "bytes": 7993,
+      "sha256": "18969073f5f53798a5e9f37d05fcf6a26ad4cc8c9ffb3e5d88d8bc0523c17960"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/fixed_generic.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787309224,
+      "bytes": 8549,
+      "sha256": "0185be2436b154667da33fc7bd8af6c07290980681c767fb2d3c89985cf7d308"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entenc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787529434,
+      "bytes": 5905,
+      "sha256": "1d94e58c8c007d4012fbdc85c365fb68f9a1a75af100f5f61d259d886434c8a5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/laplace.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788978277,
+      "bytes": 2349,
+      "sha256": "27102a1e7f24879c6871df971b7215b119d574bc25a3af9740c343d3b285ae82"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/pitch.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787796977,
+      "bytes": 6252,
+      "sha256": "9104a47681a39cb58051869434af85557fe0d31aab16d73ddb4ca508b6cb5877"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790727664,
+      "bytes": 31,
+      "sha256": "7bb393052e17439c1dc883924e643bcf99a6a952c6dea2583e0f67af44a734dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/rate.c",
+      "mode": 420,
+      "mtime_ns": 1787667481787223474,
+      "bytes": 21497,
+      "sha256": "5bc158186d35553e6155d0afdcf46de2b9ba02dba9cac541d0a6f847848e799a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/bands.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790286745,
+      "bytes": 5443,
+      "sha256": "66148fa2b890edf76608a45f4ee92743be57078a6f1447528361699a7479c62c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/mdct.c",
+      "mode": 420,
+      "mtime_ns": 1787667481791699630,
+      "bytes": 10893,
+      "sha256": "cf692e127fbb490057c5144e0598c3fb2c060f49bf1577c327bc46a5081c9c38"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entcode.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788809276,
+      "bytes": 5422,
+      "sha256": "08b8432b85d844efe4357a1ab6a3b4573d325d50ea918179b5d38384ee256d0c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entdec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788739317,
+      "bytes": 5348,
+      "sha256": "31485453c516ad9be38a03b50a3c450fd5a9b7c7fad2d9e6c05357fd07efe0a9"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/cwrs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481787037889,
+      "bytes": 28256,
+      "sha256": "7cf571339a139063b6a6b3d29b32cdb0760cda81307f14eab0bfae40eecaa520"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/modes.c",
+      "mode": 420,
+      "mtime_ns": 1787667481787916562,
+      "bytes": 13989,
+      "sha256": "12d2f63b668328261473218ef8b96ad38c383a6df171c8176531c04e13ce9923"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/ecintrin.h",
+      "mode": 420,
+      "mtime_ns": 1787667481789317738,
+      "bytes": 3679,
+      "sha256": "c1100f45bdf70d2243740a7891a5def54cf483b51d024a35ac915b630639b556"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/_kiss_fft_guts.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791448253,
+      "bytes": 6010,
+      "sha256": "0214dfe2aabb3b81d88fe814b8253fc2ec6da12bbbc98e08c1011a5bd60e3b29"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/float_cast.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788102480,
+      "bytes": 5389,
+      "sha256": "eb057e62df3e9fb1d4d9bb4a25804e89886037a7c5465bc8f1069570e572b003"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/celt.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788658150,
+      "bytes": 8038,
+      "sha256": "310d09b94f97b639c3c9fcc701da0c12479bb0c956592f474d77b22f2f1f2d28"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus_multistream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787090431,
+      "bytes": 41,
+      "sha256": "0081acdab2cd4b3d26b5e2a2ff01fef0e5dd9e6d83dfd4f59654da81bd58dd80"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/celt_decoder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481790008368,
+      "bytes": 50982,
+      "sha256": "410ad9d45040b93321cfbc9b8930c2ad6b0781948c01363351e06f80b5008afa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/static_modes_float.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788358232,
+      "bytes": 50919,
+      "sha256": "65fdb130c42cce36caa4bf29dd65ebebb65a6ba5c1325bcf3d67a548e876ed72"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/quant_bands.c",
+      "mode": 420,
+      "mtime_ns": 1787667481787711519,
+      "bytes": 18713,
+      "sha256": "a09e566d18906aabe0ffe65bd9b58a695c8aa1ff7da5ceebcf32d7e7b50c816d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/vq.c",
+      "mode": 420,
+      "mtime_ns": 1787667481790570288,
+      "bytes": 12825,
+      "sha256": "307e7ca13432f798b8d3117d28e711665ca470987f9004757706483cb160d821"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/static_modes_fixed.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788569066,
+      "bytes": 32819,
+      "sha256": "fd5405b0b95073d6fa8810395a79a50e9457de20a4eb65e67421c01da01ce7c6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/mathops.c",
+      "mode": 420,
+      "mtime_ns": 1787667481790813790,
+      "bytes": 6823,
+      "sha256": "1bb9acef1450ce67d6cd63f007e8fcc3ca5ccfea4c9b22131d853da5d9298510"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/kiss_fft.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787401141,
+      "bytes": 6710,
+      "sha256": "4d527e0570217179632b49f7eb720ffb6bb3068a49c9700f2599e9ad42406dcc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus_custom.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788856985,
+      "bytes": 36,
+      "sha256": "606743c93f41ead33bd037b283f796dd0d533da7423f89e95b4bdc95eb89bc2d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/celt_lpc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481789648949,
+      "bytes": 10308,
+      "sha256": "117ffabd590746cbb6c9ca3f77693eb533d48014bb30ab3a305682459e1f2ca8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/rate.h",
+      "mode": 420,
+      "mtime_ns": 1787667481786715387,
+      "bytes": 3284,
+      "sha256": "fd7d4e7263e57fe57f6d0e2d9c8bf0e59a98ade0d5af561ebbc2df40328a28a6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/pitch.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786848054,
+      "bytes": 14888,
+      "sha256": "be60adaa68ef0b197e56e5f8282eaf0c31c6debd68afdc32ddf26c219b31cdf1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/laplace.c",
+      "mode": 420,
+      "mtime_ns": 1787667481789728574,
+      "bytes": 6252,
+      "sha256": "ba82b13169c6655756ed295e9f08ebeb1d22bb7217334eee3bdaecf9f1f464e2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entenc.c",
+      "mode": 420,
+      "mtime_ns": 1787667481790898332,
+      "bytes": 9860,
+      "sha256": "23694e69bcd49510f4e6a2e40b849e67dea65f8e0b5726adf60d1ed9535b6478"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus_types.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787448558,
+      "bytes": 35,
+      "sha256": "592f58cd56b0f719b1441d3db55725b1719c4dbecaf48d57b8b808a27dc9b4d6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/cwrs.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788919152,
+      "bytes": 1885,
+      "sha256": "7705be67d58e7fbdea384dde5f3c404ef814fbb8ecbfca61f731d11e8201bdc7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entdec.c",
+      "mode": 420,
+      "mtime_ns": 1787667481791363127,
+      "bytes": 8369,
+      "sha256": "39b222df6ec4287c526a2b4deb8ca406fb68f92b06a4aa1450c0664459710b1f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/entcode.c",
+      "mode": 420,
+      "mtime_ns": 1787667481791205793,
+      "bytes": 5695,
+      "sha256": "9df7a4830a2466e7d77c46359607d77a8a5ce08037d0f49572a106b02085c1df"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/modes.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791269585,
+      "bytes": 2437,
+      "sha256": "c38ac61f218a9ff27a0222bb2ebffe9bd8203041fa0a38fe733ece7f1bed0b1a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/mdct.h",
+      "mode": 420,
+      "mtime_ns": 1787667481790093952,
+      "bytes": 4776,
+      "sha256": "c70bd44adeaccc26aa70c8678acb4f0ecb6371c2290741ffe87c44ab3f03ab3a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/bands.c",
+      "mode": 420,
+      "mtime_ns": 1787667481789232654,
+      "bytes": 51334,
+      "sha256": "aa65d310114652f78eef06e75d5eda8a7844748238878b25829dad6fe7a83e57"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/vq.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791608587,
+      "bytes": 3109,
+      "sha256": "7ae88b5432a9ddd666ab61c9a608107535a7ecc7126df5a42787147049abc1ae"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/fixed_debug.h",
+      "mode": 420,
+      "mtime_ns": 1787667481788021396,
+      "bytes": 22654,
+      "sha256": "2bfdc47465606df0754e65d3912772fb6e3d89295aab5ae0f395f0ae96c5e886"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/quant_bands.h",
+      "mode": 420,
+      "mtime_ns": 1787667481787596768,
+      "bytes": 2974,
+      "sha256": "fbe7d733d3dcfd7d2fd3436fb50a62c62a327997b479c9c72770900b7e6abfe0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481789567740,
+      "bytes": 37,
+      "sha256": "ccc671b9be24a459e443ce78c16e181ddbcfafe8d516c216d63fa57795a8626f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/opus_projection.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791028833,
+      "bytes": 40,
+      "sha256": "055c67e6b964a545bb100b3164c84de9d327ec4cf5efb47e962eec86b89bbd24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/celt.c",
+      "mode": 420,
+      "mtime_ns": 1787667481790672164,
+      "bytes": 9102,
+      "sha256": "7fc63f4f65f0bea60af57ab90e7fcfb08c01f8066e77088a0ae0c19f23185ebf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/celt/arch.h",
+      "mode": 420,
+      "mtime_ns": 1787667481789407614,
+      "bytes": 8500,
+      "sha256": "f68968ce97da945db33f844374ffc31f9200be229bf9da1b56735eb8e969ee00"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481774229217,
+      "bytes": 54623,
+      "sha256": "0d5e90fe5d2651ce616b238a81b33d393949b99ef9528efdbd653c0097abbbd4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481774317551,
+      "bytes": 7112,
+      "sha256": "1b0a757e6835e66c1f0807175614552c5d985fab4a7fe52914b48c0a9d1e22a0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus_multistream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773595504,
+      "bytes": 33540,
+      "sha256": "49b727edb7306f94980713bb6c2777fa1fb52de00005cd77c5aff3b935435c22"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus_custom.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773811005,
+      "bytes": 14847,
+      "sha256": "f80f26efecee7485faaf95735dbac148767af316d70a2c7bd1da666b71c6ce4f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus_types.h",
+      "mode": 420,
+      "mtime_ns": 1787667481773681046,
+      "bytes": 5157,
+      "sha256": "19cb301ea1eedbcbdbb5049363de061893bf11c20e505a657b69ce6ffa5b11fa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481774004965,
+      "bytes": 36680,
+      "sha256": "8918f65309058be1921e59e9ef9cd4081497ce8a487e55cb45c5547046447d9b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/include/opus_projection.h",
+      "mode": 420,
+      "mtime_ns": 1787667481774427843,
+      "bytes": 28240,
+      "sha256": "a53752449f55b5f60679eab8fda96835102251aeefccf7c54256460d02747216"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/celt_lpc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782045021,
+      "bytes": 30,
+      "sha256": "3064b8cb8c3acc05cb78f9c6a2eef5a3bafd687859e6e62b9242710b05165d69"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_parameters.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775255349,
+      "bytes": 5522,
+      "sha256": "c2cb2581e2c6a34cffb07bd7daca72478c735f4f3860591000ce4a1d26629735"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/main.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781573934,
+      "bytes": 33034,
+      "sha256": "3d981830c549cf5668c1ff45c58705150a2113307f66913f85d4d971ce5c9eee"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/gain_quant.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783492198,
+      "bytes": 6923,
+      "sha256": "9edcdbe658efbe43b366361f180dc699b1130c1f88f90bf10c9105c984f10ea8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/VQ_WMat_EC.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775347974,
+      "bytes": 7134,
+      "sha256": "86f88436532f0c2beab906fbdcc3e0c0a35b938e1aa67ee924ff2e049f1d0747"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781638435,
+      "bytes": 29,
+      "sha256": "4f0d27bf1c04b6b55f82559ddf3fb59a1b1f390d5a5b1d09efe5dd254731a4dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/cpu_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782882402,
+      "bytes": 33,
+      "sha256": "04497bbe75882f5c3a21fffd163fcc40ece0627d0ea0902056768da7663fef38"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_encode.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783418531,
+      "bytes": 6124,
+      "sha256": "ed3cb5948f4f6a141c2044b2d4a0baf24d20c25e833f601ffe71f780d9f517e5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/os_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481786488427,
+      "bytes": 32,
+      "sha256": "fba89e12c4bb2c71779f5a10bd1f157d04e0af40a348e182148ac267d06a9102"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_private.h",
+      "mode": 420,
+      "mtime_ns": 1787667481785933423,
+      "bytes": 4553,
+      "sha256": "b14e6d03394a911d15eb9860922b7ecdd346d07f728f262d22e42f7bfc17ea3c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_pulses_per_block.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785787297,
+      "bytes": 11418,
+      "sha256": "53b124b186c44f464f8e5679ce78ec1a4a9b23406d4b33b4b22e559369e502a9"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stack_alloc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481785688296,
+      "bytes": 33,
+      "sha256": "12ebdf46f1d6d93efd6b6a3b6acfa3deaebccfc61a4d54f76ff81e445d24981a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/check_control_input.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784357329,
+      "bytes": 4934,
+      "sha256": "090574b4c492ef4754454c6577bc6dde21993211a6f7287f4dafd0ffa2c6900d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/control_audio_bandwidth.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784224619,
+      "bytes": 5914,
+      "sha256": "e40202554d3033e3f8a4830fc6e4a050c8c82801e533a2f6f7f23e5aa468a92e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/control.h",
+      "mode": 420,
+      "mtime_ns": 1787667481783168737,
+      "bytes": 6487,
+      "sha256": "19de9db5a13970beac7e403caae865779765941d5691624a0c65d414fd32fa0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/interpolate.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775773561,
+      "bytes": 2596,
+      "sha256": "6f8cf8745124908c248e38ceed41e2b3568a41f41351b3e25fdf1af9982be5b2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_decode.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776286189,
+      "bytes": 4761,
+      "sha256": "1a6b4f544ac86dde6617279735e45a156ec532be9b5b27aca9a94abd5c151c73"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/debug.h",
+      "mode": 420,
+      "mtime_ns": 1787667481786211758,
+      "bytes": 12994,
+      "sha256": "90ac71f372fb650f3918e0c9b4144a0bd2874d0df0b308426187a5fd236955fd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/control_codec.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781760394,
+      "bytes": 20586,
+      "sha256": "cd49e266e81371bc0cd158c5c03ff961d98b8b23cfc639bb9089dbc0eebbda2f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782275481,
+      "bytes": 9926,
+      "sha256": "24886a95fc8aab01502e33932d7ad3364ec1bac516ac8431871dff680a7772f4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/LPC_analysis_filter.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780532969,
+      "bytes": 5010,
+      "sha256": "c75b7e1a321e742d3433bd0527a8417ea9a2d66c7c9aad3b122959022a1c561a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_LR_to_MS.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776202689,
+      "bytes": 12476,
+      "sha256": "7045e59a6e5c49707a11e8f5adac7ff2f3a8438055afe9115f43e58f96d9963d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_gain.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780444760,
+      "bytes": 2514,
+      "sha256": "37bde82e567e0dcd172bdc1a2867044b190d001a1c0a97c7bce67f3ba47eb9d8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/main_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481783090653,
+      "bytes": 28,
+      "sha256": "8af404cc9ed53c64c1568e2922c92bea889215933ab1a27f59c0555a10a0fc2b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_rom.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784426538,
+      "bytes": 3294,
+      "sha256": "68088e0750482fa05be18d571a02b791576376e3cdc48fd2cc127cf333599efc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/PLC.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785543837,
+      "bytes": 21979,
+      "sha256": "77eaf1ae10564aed4bffd0308bc2077198438b75663857830e5997ce3f221c6e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/entenc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481775909895,
+      "bytes": 28,
+      "sha256": "d6c65e67e08e5337288e12030343c0d805247fdad1a9313d336d99b25b42661c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/quant_LTP_gains.c",
+      "mode": 420,
+      "mtime_ns": 1787667481774954055,
+      "bytes": 7341,
+      "sha256": "6b1f592fddb7238643c2a35dc691042f721d14200f45cade1f91d52737bee833"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/LPC_fit.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780746595,
+      "bytes": 4037,
+      "sha256": "6bb5aaf1d62d6ff4f40d5ffbaf2e0ca2c436b50249f42e5c29cd338adce0f0aa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/table_LSF_cos.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786296842,
+      "bytes": 4186,
+      "sha256": "252d28ee3536df99d55e8f471cb8f271b3300964bfcc8e7eaece9a5882f3f4bb"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_indices.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776382565,
+      "bytes": 7241,
+      "sha256": "b149dc20615d61f76c69b7333ed3ef7a6eeb2715a141dbfc1474517d52be5d9b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_unpack.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780260800,
+      "bytes": 2944,
+      "sha256": "caf93ce0ade5db6fef66cc3f5ee84d618c285e8abf209b0825d8f470f1915185"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_find_predictor.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783044653,
+      "bytes": 4369,
+      "sha256": "39d3ee565379b1727c502bcb58e9474192ecf831e9dbee73185f9781322b07b0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/shell_coder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785423461,
+      "bytes": 7713,
+      "sha256": "f54463a2cf918c9c876abbf397ac686e74d42724bc9107252e05fd0689cd1ec0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481783775491,
+      "bytes": 31,
+      "sha256": "7bb393052e17439c1dc883924e643bcf99a6a952c6dea2583e0f67af44a734dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/LP_variable_cutoff.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784972708,
+      "bytes": 6547,
+      "sha256": "ece3b5dbbd56c69ee43f0cce4ffc49afc344ee63c084267b62f595a8e926d87b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/pitch_est_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782113313,
+      "bytes": 4061,
+      "sha256": "ed1230792944c3cdbf1762f5e8a612baaf7349d66d57ade4764f5f7a0961dc98"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/define.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784059826,
+      "bytes": 9926,
+      "sha256": "78cabc3f77cf94fec0aee9044c5f117b29896a84e9f26815daf6e82f02b726d3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/process_NLSFs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783712408,
+      "bytes": 5442,
+      "sha256": "3c569dfbe6a80b1134eae25bba6ed8ec541f86b14662502ba8e658cbaecef946"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_core.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782974194,
+      "bytes": 11895,
+      "sha256": "9441ffdac4d6745b4052fdac3d326d1ebe47f14f3fb8f2e28cb9f312ce7b2179"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/pitch_est_tables.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786377176,
+      "bytes": 3584,
+      "sha256": "443594d2821212340c4f21d214b28ed2ce3ca449fd898191a49db73cfad4dc8e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_pitch_lag.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780912971,
+      "bytes": 3063,
+      "sha256": "d1c00d859c1c4be406cf016653d4cb08b9a2f0395ed97bb6befd9a43726e9735"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_quant_pred.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776612692,
+      "bytes": 3399,
+      "sha256": "fecc90892aefc12f7b4a6171a74b1ec7a329ff00127db291673e6f212a6ba11e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_down2.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780670470,
+      "bytes": 3470,
+      "sha256": "6103c045450526d02a6ada7cdf1382e7e2c83ee0b7af8f9bd5f472b2ba42ae18"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/ana_filt_bank_1.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784896957,
+      "bytes": 3765,
+      "sha256": "eaa57272e342d5d107ba7cc58ed08d58898f84596618dc57f9ca471f5862c85d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/A2NLSF.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776950111,
+      "bytes": 10754,
+      "sha256": "7aca2e48d7bca2542b0344bb49ea40c2b8114caf9df96071e91a4767342a046a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/sort.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776797526,
+      "bytes": 6260,
+      "sha256": "06565ab1ebde95b4e593d7d99d30ee5652337791f8260dc95c5db6c8c240560a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_pulses.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784829623,
+      "bytes": 5593,
+      "sha256": "dfaf085b43f489507d4d211fdd0ed0f13546ac8deff1746111362ca2aa3c9d4f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_stabilize.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780362843,
+      "bytes": 6342,
+      "sha256": "783f778941e36e7e6e57112657a1bc32d348f1c8e7d580807e1d8386c3f51bcd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/entdec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481776528149,
+      "bytes": 28,
+      "sha256": "ad8621dba71ff85925a74be8f960735d2d98f7c958ecabffb4df8a807614e00c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/ecintrin.h",
+      "mode": 420,
+      "mtime_ns": 1787667481780980847,
+      "bytes": 30,
+      "sha256": "1620921ce31ff4043e87f8fac68cdb94259eaf5702e7470539b7f6c475b01515"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_private_AR2.c",
+      "mode": 420,
+      "mtime_ns": 1787667481774626678,
+      "bytes": 2660,
+      "sha256": "b4ed9ade0170fff42c38de32473d04ba22f823fa78da4a32ecdc9c3c823ade90"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/errors.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782827526,
+      "bytes": 3640,
+      "sha256": "3bbf21416af6475200e55cbfeacf8dccef88455e31352735e4d4fecdda84ddd6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_NLSF_CB_WB.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786049049,
+      "bytes": 14494,
+      "sha256": "6e070f5d09f76061fb1affdede32137fe6689fa63d4d47ac4b0c9122a251bdb7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus_multistream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481775164015,
+      "bytes": 41,
+      "sha256": "0081acdab2cd4b3d26b5e2a2ff01fef0e5dd9e6d83dfd4f59654da81bd58dd80"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_private_IIR_FIR.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783332655,
+      "bytes": 5226,
+      "sha256": "be7064894499bc705953ace0342ae924e177b9aa3b1b82e7351abf4dd02ef350"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/structs_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481780593303,
+      "bytes": 31,
+      "sha256": "e288300d89e5099abde3a3b624111c632ef742a3184a841bf36bce56c61a1292"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/dec_API.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780176466,
+      "bytes": 21741,
+      "sha256": "aec4ac6cdaceaec612852bfedd4a8a77fa6340d40d90f1e7221fdae76030f123"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tuning_parameters.h",
+      "mode": 420,
+      "mtime_ns": 1787667481783629449,
+      "bytes": 6191,
+      "sha256": "752c03100137fb26204db35af2d435912a80fefe848a6aac1f709757d53f204c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/LPC_inv_pred_gain.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776080480,
+      "bytes": 6156,
+      "sha256": "27a76fd7f5d661bcc40e65e4862fbfb95978cf0ecfa4c8422c529f3d0c6dd97c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_NLSF_CB_NB_MB.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781195182,
+      "bytes": 10780,
+      "sha256": "73545475b0e7b89c6b0f252a563ae5eb83bdb8fa93f093a791e9c51bcce74c2d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/sigm_Q15.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781838353,
+      "bytes": 3159,
+      "sha256": "3c539b4dde8c7197aa8fda4e54117e0ea796eb261203afe42438c89bda8d2aa2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/MacroCount.h",
+      "mode": 420,
+      "mtime_ns": 1787667481775442642,
+      "bytes": 20764,
+      "sha256": "d6cf28f491e4521002c2569e6a08a2edf07fa0e3e57b86aab4b9938bb5f06a9a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/API.h",
+      "mode": 420,
+      "mtime_ns": 1787667481775596351,
+      "bytes": 8191,
+      "sha256": "09005f6b5df3cff217181ea542cb80ab326d2264d8c64c5244749614d205406d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/debug.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775993896,
+      "bytes": 6937,
+      "sha256": "fa00c137cde47da903fd2b20a193a314bfadb7a2dc7363d20880d27bc7cd072f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/bwexpander.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785348669,
+      "bytes": 2755,
+      "sha256": "fc15c0b29f0f19be9008b8960eabaa1da6bdfbf94c9dcd85c108fc3cfd41fb85"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782672484,
+      "bytes": 7178,
+      "sha256": "ec392c03ba77e7a049fab3c504463f2c6710c4d2c4a777897007a7b0a1b9f959"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_frame.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775854395,
+      "bytes": 7383,
+      "sha256": "03cc2312cb13c29ac2d5d03302ecd68847410f64e687a9cfe4557b4a7dde79e5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus_custom.h",
+      "mode": 420,
+      "mtime_ns": 1787667481776858402,
+      "bytes": 36,
+      "sha256": "606743c93f41ead33bd037b283f796dd0d533da7423f89e95b4bdc95eb89bc2d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/control_SNR.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775100764,
+      "bytes": 5442,
+      "sha256": "42633a0e336aedcdd32dca14e87bc6b24d88f5bc5bf7057e6f1c4dffe2be3a0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_decode_pred.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785107251,
+      "bytes": 3412,
+      "sha256": "5a0b4d1336e73d76fc319f841ef997e039fc20264d3b60ada9039af9d83df94a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/encode_indices.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782456857,
+      "bytes": 9355,
+      "sha256": "da3c6df828ff933ad81348e94ee000308f762a10c7023640b52612578d882729"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/HP_variable_cutoff.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780060924,
+      "bytes": 3984,
+      "sha256": "8ee927910605060c1424568dd071c851f58a8ce47c6fb8e8b827d2f498c68362"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/code_signs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785281960,
+      "bytes": 5549,
+      "sha256": "36458eaa27481b955f98f5755dee4dff2ce23f868f8fe9195cf1484f9ebf6a10"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/macros.h",
+      "mode": 420,
+      "mtime_ns": 1787667481777026153,
+      "bytes": 6415,
+      "sha256": "82ba3e4e241ac65c711634c8979f21a253bdbbf8a9dc2ec93a4a6342e1ca6813"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/log2lin.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781992729,
+      "bytes": 2631,
+      "sha256": "91e923ceebe38e5d64c00a66dc14b5e2197381c92574a85040e60e3deb57d53e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/biquad_alt.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785628837,
+      "bytes": 6881,
+      "sha256": "a2db5a19df2a21fff8dc2e46e7a0a3bedc8829b4b84acdd54fe5159d0d849593"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_LTP.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785866131,
+      "bytes": 7427,
+      "sha256": "856574054503e8f316904d2cdbb8d48ddbe5bec18e2787004f81a6c29bb6e656"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NSQ.h",
+      "mode": 420,
+      "mtime_ns": 1787667481782748734,
+      "bytes": 4288,
+      "sha256": "7ef6eec66064082bde0bb32873c826b695b88ed2f70b72a07e481d08517819b3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_private_up2_HQ.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776711359,
+      "bytes": 5362,
+      "sha256": "137afaa45fba2ae5a7e9c8ce2af5f4ca0a9d9e01a684e59cbb6af69fed62553c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/MacroDebug.h",
+      "mode": 420,
+      "mtime_ns": 1787667481783895159,
+      "bytes": 33581,
+      "sha256": "aefab84ea6848a81b1c48bbcf60935f70751ded68853d5c7d0ebb1249bd75773"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_del_dec_quant.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782198439,
+      "bytes": 11891,
+      "sha256": "40a83dd5afeaf66f7a06d11bd1b2789697b405e6936dac5ce9c405d7ce489088"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/bwexpander_32.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782596150,
+      "bytes": 2570,
+      "sha256": "e307bc7a8cca2fea917dd0a032722f66e2f069c13b06f3ca68ee83418ff6b2b3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/SigProc_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784591539,
+      "bytes": 39259,
+      "sha256": "5ece0b4b125f14e1bc5b24dd6e5b3cf59faff7f375ad084d0c87369fa30ed88c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/PLC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781441100,
+      "bytes": 3340,
+      "sha256": "5b895f276954967fc43beec3a34395eee7c21f0b34e72278f12aeb02429fb3ec"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_rom.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783971034,
+      "bytes": 4742,
+      "sha256": "20d586dc20889e4ca382dfa4d6f4fa454ea803082a907dd19487ba0462fef903"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/Inlines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784755040,
+      "bytes": 7314,
+      "sha256": "d8d637375bd1e1525ba20dfb9103781becabd9aef9decd64cc3a5402cbc2e838"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/structs.h",
+      "mode": 420,
+      "mtime_ns": 1787667481774863929,
+      "bytes": 21697,
+      "sha256": "854f929f001a30ccc32eb49abc798eb03bb36f03633c6b60bf2c814b42f4dd34"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus_types.h",
+      "mode": 420,
+      "mtime_ns": 1787667481775497184,
+      "bytes": 35,
+      "sha256": "592f58cd56b0f719b1441d3db55725b1719c4dbecaf48d57b8b808a27dc9b4d6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_structs.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784672039,
+      "bytes": 2615,
+      "sha256": "b038e84c7d79bcd31bbf524dba64103d17ab66c5006cd2b6ad7ba3289226cd18"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_private_down_FIR.c",
+      "mode": 420,
+      "mtime_ns": 1787667481774737262,
+      "bytes": 10892,
+      "sha256": "29b276d027eba552a208a371dc043bc89fff6afaceee23e000e10835898cf346"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_VQ_weights_laroia.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786125466,
+      "bytes": 3932,
+      "sha256": "020ca1026acd01ed9a24e2ec973ca7e13ad9bee380daf4532742667ba29b33de"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/resampler_down2_3.c",
+      "mode": 420,
+      "mtime_ns": 1787667481780827637,
+      "bytes": 4760,
+      "sha256": "00f635968fd6eb6f01d87771fad3e80353e3abce8a5d8ac5aaa2bd5038593941"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/tables_other.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781925853,
+      "bytes": 4778,
+      "sha256": "7d66f3167414bb957e218c2f1848074266a648327e223f25f34bb60c633f62c0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/CNG.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785205168,
+      "bytes": 9915,
+      "sha256": "480f193bdccd08130c824f5da12e60e346dd9ba96bfd67a3381d8a500af4be30"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF_VQ.c",
+      "mode": 420,
+      "mtime_ns": 1787667481776470441,
+      "bytes": 3970,
+      "sha256": "9b44e8f406d83591bb7d0caaedd8f355bf226d391df9a95041155425b019e8a7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/lin2log.c",
+      "mode": 420,
+      "mtime_ns": 1787667481786439176,
+      "bytes": 2215,
+      "sha256": "7a51a499749e33b2b8adc650f24eb3225aa73a2e98dca33058a400ba99565cdf"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_encode_pred.c",
+      "mode": 420,
+      "mtime_ns": 1787667481785036750,
+      "bytes": 2880,
+      "sha256": "aaeb2a5bc741f46049c251c8fb99f2338fcb5c33d63e3c548073f706e953725f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/NLSF2A.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782365315,
+      "bytes": 6357,
+      "sha256": "403d1532b220a0d423f144b21bbaae25662fde36617df835786750232b69b217"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/stereo_MS_to_LR.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775689102,
+      "bytes": 4894,
+      "sha256": "7d93879e47f71db11ceeacf4225cc7a02522d0a97c983f06349075dc80d8c543"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decode_pitch.c",
+      "mode": 420,
+      "mtime_ns": 1787667481784144119,
+      "bytes": 3712,
+      "sha256": "f892dc0d2f8b5460b861a45b7e4f4214a984eed909e95abc31fc8b4dcd748eab"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/decoder_set_fs.c",
+      "mode": 420,
+      "mtime_ns": 1787667481782532191,
+      "bytes": 4963,
+      "sha256": "2b217e5d11d18f2318770298836a54e82f25343b986f100d63f09e884e1a16db"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/encode_pulses.c",
+      "mode": 420,
+      "mtime_ns": 1787667481781285891,
+      "bytes": 8834,
+      "sha256": "dea9c1ef3d25c7baa28a8e59261c80cbee3c24c3f641d5a5fcb77db95d97469d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781096139,
+      "bytes": 37,
+      "sha256": "ccc671b9be24a459e443ce78c16e181ddbcfafe8d516c216d63fa57795a8626f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/inner_prod_aligned.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783247321,
+      "bytes": 2446,
+      "sha256": "78e9d5d4692c2ac7bfdc7cc108fabcc78f7bcf14a4d5882f2b7ccce5bfd52ca8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/init_decoder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481775020972,
+      "bytes": 3053,
+      "sha256": "068ad4f1281b3b4351088575298d9ca6157403476c7422225e25234eb59c7a7b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/opus_projection.h",
+      "mode": 420,
+      "mtime_ns": 1787667481784279578,
+      "bytes": 40,
+      "sha256": "055c67e6b964a545bb100b3164c84de9d327ec4cf5efb47e962eec86b89bbd24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/typedef.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781369058,
+      "bytes": 3507,
+      "sha256": "b14426bec77050ddc0c70de297a9f60d7289d5a56912d4074f71ec2231f7a441"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/sum_sqr_shift.c",
+      "mode": 420,
+      "mtime_ns": 1787667481783556240,
+      "bytes": 3785,
+      "sha256": "9849bd84c1c1427eae321d5857eb900332f5488870352bdecf069f738fffd438"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/arch.h",
+      "mode": 420,
+      "mtime_ns": 1787667481781038639,
+      "bytes": 26,
+      "sha256": "0758a1b151f6e0b6b4cdc0166bb35c41ab2e1aaf213db23312ad7fb77c75ed9b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/celt_lpc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778770707,
+      "bytes": 33,
+      "sha256": "2c0ec74ada1579f9da560eccd9d7d2b3625393655331564f5967b7ab62e6c457"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/main.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778561455,
+      "bytes": 21,
+      "sha256": "e2d4393dc867d808bb48a3bbe2c49992e13f193407b786e5ecafb8e491ea8394"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/stack_alloc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779841006,
+      "bytes": 36,
+      "sha256": "053d3833fe2ba47f7051ea0433bfcda7cffe017183c6a3c16a38d2a46bd4ec12"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/corrMatrix_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777857284,
+      "bytes": 8330,
+      "sha256": "f2f41c998eb560da842cca83ebc62cc56d28c10c48960a984b9e0715e08883d3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/schur64_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777695574,
+      "bytes": 3989,
+      "sha256": "382b19ae72f3ef06d09677e5820813390852bae2507965461e94ed40ebe6a0e7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/control.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779224293,
+      "bytes": 24,
+      "sha256": "75fcf338622d89db56e057fffe549bc666818375777bce7dbc06b332c051ea0d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/debug.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779989840,
+      "bytes": 22,
+      "sha256": "f9efd50b1705e50d23e44df4a02a3e21c876e24830e64037f2016eaba0d49c0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/LTP_scale_ctrl_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778973958,
+      "bytes": 3323,
+      "sha256": "9a3b40d42d8736ffbf89f3849fe20dbc9e334c158baeb45143c71dc9aa6b0af4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/main_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779166959,
+      "bytes": 19215,
+      "sha256": "69c40d33a6da18d946773f2f0b3a02341a85a75182a956633b6c165334852e0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/entenc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481777381489,
+      "bytes": 31,
+      "sha256": "238dc086008e78e163cbb21dc1a6338bcae01b6378c1dcbfaf0cf14fcd235c15"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/burg_modified_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778317370,
+      "bytes": 16749,
+      "sha256": "a60c05305bc20e46c969de79cae539dc9bdf67f77ef32033765bf8d12c9936c8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/pitch.h",
+      "mode": 420,
+      "mtime_ns": 1787667481777517406,
+      "bytes": 30,
+      "sha256": "d2c2980639b7c953108e61da14ccbd631a8860c3808284569acacea5f09d3c24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779409128,
+      "bytes": 34,
+      "sha256": "0bc23aab861e0f77744a08200541950d8c06cc6219fc2309390b120092243571"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/pitch_est_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778830457,
+      "bytes": 34,
+      "sha256": "8f63bd91e9150bb53ada5bfd0731a82387c650c3a1e474ae241c0c62de87024a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/define.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779463128,
+      "bytes": 23,
+      "sha256": "70656345b1d87b09d841fb646154c7f865e35916b207c755bca0a3da6f34e240"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/vector_ops_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778902582,
+      "bytes": 4762,
+      "sha256": "d28363008af9e6451750136d14fc4df8c44d09fe92210f83ab4d0a5487ebe69f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/residual_energy16_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779621212,
+      "bytes": 4832,
+      "sha256": "d6b8253b0ef60fdff38459817612dae560a5f6b32e6a3edbfe169af317d193e8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/entdec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481777914034,
+      "bytes": 31,
+      "sha256": "07585b985004934bbde998ac36675bd83ff6d2d1736901407dbebeaedc7bf329"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/k2a_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778708289,
+      "bytes": 2670,
+      "sha256": "ce275b00b9ea7ca99f846b31e35b6296befda6f475c56cf4be45d576c465be0d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/find_LPC_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779781297,
+      "bytes": 7356,
+      "sha256": "6595fcb823411bfcfa4ed95ccbd8388b2aeef2e7cbb9a1bfbd6cb9992ff60e9c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/structs_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778409954,
+      "bytes": 5152,
+      "sha256": "a01a3611c279d8f8d56d75f609fae8d4d3788bbf09891fabb709f904630523c6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/tuning_parameters.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779357419,
+      "bytes": 34,
+      "sha256": "47c117cb30aa487b28ad0baf61f2065b67386afc4227f704e70f213f49ce763f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/residual_energy_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779052500,
+      "bytes": 5384,
+      "sha256": "e2ea94d15a0640673c10cd4b9b2d3c3b83aa436f530cd060c81ecc4d2adec73d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/find_pred_coefs_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777780408,
+      "bytes": 7612,
+      "sha256": "58318437f58f32d747d7c0f0f3d4a883ae26890d77a483f8e6b95b46bed369ba"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/process_gains_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779305752,
+      "bytes": 6590,
+      "sha256": "5d3baae8ba95cd8858611f53965777d642d26196039d522c1d1fe29ff77fa9b6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/LTP_analysis_filter_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777607157,
+      "bytes": 4725,
+      "sha256": "d8141c6f797f11f2a2c2c4b063459e25cf2254fa16667efd7dd1c5e9d5060cfd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/regularize_correlations_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779697171,
+      "bytes": 2621,
+      "sha256": "8bef888dc96060989307fe427499ce226e1fc72f743c86b8595899e2ded376e4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/SigProc_FIX.h",
+      "mode": 420,
+      "mtime_ns": 1787667481779532670,
+      "bytes": 28,
+      "sha256": "b510bf00adf0f702a955ffb861ac8cd0b83e614a3663a66f81eadfd4d2070bd1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/PLC.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778509746,
+      "bytes": 20,
+      "sha256": "f972e4b7db916b73f0242ebf15b9168bda606c8b4cf6f886c2aff33f939efd1c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/structs.h",
+      "mode": 420,
+      "mtime_ns": 1787667481777159779,
+      "bytes": 24,
+      "sha256": "9471e3ffc01ccd18e3729be71cb7bd6bc91accb6ad3ad698e73fc482c84661b1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/autocorr_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778630914,
+      "bytes": 2720,
+      "sha256": "93a1dcadd43981783d692161de642dc7e13de54e53e01afe67e73437499ef9f3"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/find_LTP_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481778203369,
+      "bytes": 5417,
+      "sha256": "c8a13a3b0525cc9590fc11f7045f36920a54f9bf298910d6f33f9d64c4bf0e9e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/apply_sine_window_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481779935548,
+      "bytes": 4916,
+      "sha256": "cd6095bf126076a321fe55843f62455bb9e9326fb61f0c718d2d9bd7baa88b0b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/k2a_Q16_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777333780,
+      "bytes": 2617,
+      "sha256": "87b68fd36c75788c2e756c5aa0d845e82e010f2e5a8e4cf865ed0ffa60a58391"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/schur_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777452614,
+      "bytes": 4442,
+      "sha256": "52c5678c5658fa18d20644cf3a03f93838d36d69e82465890e41d7b913271001"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/typedef.h",
+      "mode": 420,
+      "mtime_ns": 1787667481778461663,
+      "bytes": 24,
+      "sha256": "cfefa60c83c626b78eeb8f1ec7436c16ec1024886d989f7081180472dfa52afd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/silk/fixed/warped_autocorrelation_FIX.c",
+      "mode": 420,
+      "mtime_ns": 1787667481777262154,
+      "bytes": 4758,
+      "sha256": "89c813de0d02d1ca806652374ddb920f88b08e8f7a69fda44240bef6b97564d4"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792510094,
+      "bytes": 29,
+      "sha256": "4f0d27bf1c04b6b55f82559ddf3fb59a1b1f390d5a5b1d09efe5dd254731a4dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/cpu_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792569219,
+      "bytes": 33,
+      "sha256": "04497bbe75882f5c3a21fffd163fcc40ece0627d0ea0902056768da7663fef38"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/os_support.h",
+      "mode": 420,
+      "mtime_ns": 1787667481793254932,
+      "bytes": 32,
+      "sha256": "fba89e12c4bb2c71779f5a10bd1f157d04e0af40a348e182148ac267d06a9102"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/stack_alloc.h",
+      "mode": 420,
+      "mtime_ns": 1787667481793202848,
+      "bytes": 33,
+      "sha256": "12ebdf46f1d6d93efd6b6a3b6acfa3deaebccfc61a4d54f76ff81e445d24981a"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/mathops.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792792304,
+      "bytes": 29,
+      "sha256": "50d633529ab0b5ed9eb3234749d7939138f994b95049761d181568dfa65364c7"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792631178,
+      "bytes": 31,
+      "sha256": "7bb393052e17439c1dc883924e643bcf99a6a952c6dea2583e0f67af44a734dc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/define.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792691220,
+      "bytes": 28,
+      "sha256": "eb4de13ce6e304ef7bced458c4acfa9b01d266339c0ff9af424d2b3c086d9c7d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_decoder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481793143181,
+      "bytes": 44251,
+      "sha256": "8e2a6e013a136e4382ceb762865c7fb477f831be60b1a8d245f4dd97262b5aef"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/entdec.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792266175,
+      "bytes": 28,
+      "sha256": "ad8621dba71ff85925a74be8f960735d2d98f7c958ecabffb4df8a807614e00c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/float_cast.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792166800,
+      "bytes": 32,
+      "sha256": "3a1a2314d99acb366fdde2537df440eca0adfbcce39db3e09a8128b81364452b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/celt.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792213175,
+      "bytes": 26,
+      "sha256": "858b78c5a99b01164a5b2468336110a113edc98aac523139cb2ad92fe30af2f8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_multistream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791917339,
+      "bytes": 41,
+      "sha256": "0081acdab2cd4b3d26b5e2a2ff01fef0e5dd9e6d83dfd4f59654da81bd58dd80"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/API.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792120299,
+      "bytes": 25,
+      "sha256": "7431604d0384646dcd3eb6ff0558f7f5e9b1228f4976ed6bd2a486763ce20f5b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_custom.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792326842,
+      "bytes": 36,
+      "sha256": "606743c93f41ead33bd037b283f796dd0d533da7423f89e95b4bdc95eb89bc2d"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus.c",
+      "mode": 420,
+      "mtime_ns": 1787667481792019715,
+      "bytes": 10046,
+      "sha256": "92a8cd974199f850d87d98801f8cc7adbe5a5c015176c7dae44c39c37ea0b400"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/structs.h",
+      "mode": 420,
+      "mtime_ns": 1787667481791859589,
+      "bytes": 29,
+      "sha256": "6ff2e991182b8fb0253a842b197128bda75993f8b13fbe0a7e46479a9f99f693"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_types.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792072840,
+      "bytes": 35,
+      "sha256": "592f58cd56b0f719b1441d3db55725b1719c4dbecaf48d57b8b808a27dc9b4d6"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/modes.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792932930,
+      "bytes": 27,
+      "sha256": "5443317d0b3530ab7fdee4fb07d7ca9fb36d6122e3462bcd6b2f851378daef41"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_private.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792875221,
+      "bytes": 7820,
+      "sha256": "f1ef77713a0291194ddd118a3b8f874e0ab7f0b06692db9ac939197ca03d61c5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_defines.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792453968,
+      "bytes": 37,
+      "sha256": "ccc671b9be24a459e443ce78c16e181ddbcfafe8d516c216d63fa57795a8626f"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/opus_projection.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792744928,
+      "bytes": 40,
+      "sha256": "055c67e6b964a545bb100b3164c84de9d327ec4cf5efb47e962eec86b89bbd24"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libopus/src/arch.h",
+      "mode": 420,
+      "mtime_ns": 1787667481792398884,
+      "bytes": 26,
+      "sha256": "0758a1b151f6e0b6b4cdc0166bb35c41ab2e1aaf213db23312ad7fb77c75ed9b"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/timer.c",
+      "mode": 420,
+      "mtime_ns": 1787667481769576976,
+      "bytes": 11561,
+      "sha256": "c50bd04e525faa3ebd8d4fa5f4613dee7d7b854164d9f1913fd03bb50fe02ebc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/imdct_s.dat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771710491,
+      "bytes": 2638,
+      "sha256": "df67421170f2be652a688847e6c6595addbd8724dafea436db03a92c9cc94599"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/version.h",
+      "mode": 420,
+      "mtime_ns": 1787667481770512899,
+      "bytes": 1615,
+      "sha256": "b63f19c1f5012005f1645e1b7bed35b7608c86098ac4e99beeb2281275b6f755"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/sf_table.dat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481770074646,
+      "bytes": 6820,
+      "sha256": "534d002e51e3c7b5b716f0db0b81a7c51a4b943abaa156e05c60b37ff44619df"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/LICENSE",
+      "mode": 420,
+      "mtime_ns": 1787667481770888610,
+      "bytes": 35141,
+      "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/config.h",
+      "mode": 420,
+      "mtime_ns": 1787667481770672150,
+      "bytes": 4132,
+      "sha256": "e6ee14270758645b297b75a6b1285b4bfa7f155736887348655a623b054ce1e5"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/fixed.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771881200,
+      "bytes": 13597,
+      "sha256": "065ec1e8c1ec59070608b18fd48f4c49c54ac01d0bf09c1009ea556e08023078"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/synth.h",
+      "mode": 420,
+      "mtime_ns": 1787667481769356433,
+      "bytes": 2215,
+      "sha256": "2812255411b62e82d6200a828235a7dd3244327a8e06e71d31beaddf0a50bb06"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/global.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771176904,
+      "bytes": 1667,
+      "sha256": "a1bb43fa2bbc099f16e807a3b3eab4408d5f0444331e0996106477e20a176cdc"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/CHANGES",
+      "mode": 420,
+      "mtime_ns": 1787667481769691727,
+      "bytes": 11108,
+      "sha256": "97d0a8326da7f32461776839e7643b6f58afd918b7d6cbd3a3781283648ac072"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/frame.h",
+      "mode": 420,
+      "mtime_ns": 1787667481767171334,
+      "bytes": 4193,
+      "sha256": "d7e942e329ce11c82baa80a1d0ff3d2750c38e78b3e86a7134f6b5677d3ec96c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/decoder.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771114695,
+      "bytes": 3231,
+      "sha256": "7b31dfe246e52caac3de53485fb61f21b7729efee4d511720abe011e835fcf9e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/bit.h",
+      "mode": 420,
+      "mtime_ns": 1787667481767398044,
+      "bytes": 1645,
+      "sha256": "10d0f36685e2828137d5b41607a959ccec625cd081d97594b96d0835c56baf44"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/layer3.h",
+      "mode": 420,
+      "mtime_ns": 1787667481772153327,
+      "bytes": 1042,
+      "sha256": "bbe2e1c34cb7a6fec5cb96216fe49476d9af97968c9016fe0e1c9309029f8d85"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/stream.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771423989,
+      "bytes": 4400,
+      "sha256": "e9b71b7b9d019b068e81a37e4d807c291eac234463ccd6b35033d27e9eb25c35"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/README.ESP8266",
+      "mode": 420,
+      "mtime_ns": 1787667481770588983,
+      "bytes": 1804,
+      "sha256": "7430f5e1e6646eba57f73e2fe6411f868f58da8d1a48ac663bcb59aa9964c64e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/huffman.c",
+      "mode": 420,
+      "mtime_ns": 1787667481770421023,
+      "bytes": 78621,
+      "sha256": "ab2066f6894766fa534f607549cf6dfce12822075347dac5abba95a1cf6ad223"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/README",
+      "mode": 420,
+      "mtime_ns": 1787667481769286141,
+      "bytes": 10367,
+      "sha256": "7bfc051a5529405510546ca3790549496f7cbf8e88f49945b90ba12cdf10d005"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/TODO",
+      "mode": 420,
+      "mtime_ns": 1787667481769181182,
+      "bytes": 1816,
+      "sha256": "c3e036dc0810e3aa22a4f595ffc667d153e3870b390b2d543ac968af220c386c"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/timer.h",
+      "mode": 420,
+      "mtime_ns": 1787667481769985604,
+      "bytes": 2968,
+      "sha256": "981ed1df6b03b898869a7d40668ddaae7caf8129ac2fd6d516602b70c06753c0"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/mad.h",
+      "mode": 420,
+      "mtime_ns": 1787667481771046861,
+      "bytes": 28192,
+      "sha256": "172acaa2d07a763e87227e88c71baa469cb9cce887b026e25b0d48a5ea5051fa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/COPYING",
+      "mode": 420,
+      "mtime_ns": 1787667481769487392,
+      "bytes": 17992,
+      "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/VERSION",
+      "mode": 420,
+      "mtime_ns": 1787667481771344988,
+      "bytes": 106,
+      "sha256": "9b186eaface5fae82756ba8b1d35c1976e70ad41de328cb9378f107f44a433d1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/fixed.c",
+      "mode": 420,
+      "mtime_ns": 1787667481769763519,
+      "bytes": 1919,
+      "sha256": "4f399c500365e898852c7f1dce14ee26fbfc704f3e9553a48e96ad7510d14702"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/rq_table.dat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481769095806,
+      "bytes": 469473,
+      "sha256": "0e32247c1bd3eb3da40535958447809c9515cbc1a8bced5653e75705f23105d1"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/version.c",
+      "mode": 420,
+      "mtime_ns": 1787667481771774075,
+      "bytes": 2571,
+      "sha256": "432aa9ae26f8ba2248d7ceb45cb1a29c309429499da1e7ecf60275eee86ceb16"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/bit.c",
+      "mode": 420,
+      "mtime_ns": 1787667481771969951,
+      "bytes": 7628,
+      "sha256": "1ac452f527d6585f92b1e59510b46c7fe8d6c9a34ad7195cd6c418bc8c536faa"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/COPYRIGHT",
+      "mode": 420,
+      "mtime_ns": 1787667481772030951,
+      "bytes": 918,
+      "sha256": "9ac7e0557d59330c17c8912659d75aa53b23b3fe0e0c79d6a2236d4cb91b2346"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/frame.c",
+      "mode": 420,
+      "mtime_ns": 1787667481771285654,
+      "bytes": 13510,
+      "sha256": "be28ab5cc4b4706cceaba2450b0a98b142832f15c107aa3e5046c596cb39b125"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/decoder.c",
+      "mode": 420,
+      "mtime_ns": 1787667481771640115,
+      "bytes": 14459,
+      "sha256": "55d78b0c52709c5a1fb632e7e253715a5012e5cf98074078239d0c1cd5a73614"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/synth.c",
+      "mode": 420,
+      "mtime_ns": 1787667481769913937,
+      "bytes": 30975,
+      "sha256": "1bac9ee73924a617589c14245642fb7cb746f0aee4cfd82d23989d7b789230f2"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/huffman.h",
+      "mode": 420,
+      "mtime_ns": 1787667481767324127,
+      "bytes": 1938,
+      "sha256": "4f7d4d5c0ff2a6a6498f12cacc9b9f583bd561db3c3bdb90e5c3bd7ba330d6dd"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/CREDITS",
+      "mode": 420,
+      "mtime_ns": 1787667481771514198,
+      "bytes": 4263,
+      "sha256": "2746d3dfebceb3e298f448e3be49183a8e92e2b79463b7bf4a861afa018a2cd8"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/D.dat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481770192939,
+      "bytes": 28216,
+      "sha256": "fd81f49c241093a712f88f141386d9131f5726ad04eec7397b0e3b111d990b85"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/stream.c",
+      "mode": 420,
+      "mtime_ns": 1787667481767088959,
+      "bytes": 5001,
+      "sha256": "de3fa4fa1c88523deb8947a542a0f0de5c2d5f41654dd595d4c9b62f49ad0d1e"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/qc_table.dat.h",
+      "mode": 420,
+      "mtime_ns": 1787667481767245710,
+      "bytes": 3992,
+      "sha256": "4bccea8efb92754681d31f3db77e9dfa895515929ee13e8513e9607d2db82263"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/mad.h.sed",
+      "mode": 420,
+      "mtime_ns": 1787667481772091035,
+      "bytes": 991,
+      "sha256": "89c3df55bcca7279cc73d061e122c9798e30babf2b2b31d6787dc87116b42015"
+    },
+    {
+      "path": "Documents/Arduino/libraries/ESP8266Audio/src/libmad/layer3.c",
+      "mode": 420,
+      "mtime_ns": 1787667481767700671,
+      "bytes": 85462,
+      "sha256": "dcadbb8c8ce78a74fc41926d75deee1541e75acbd79e63f62724d2c5a120d0c3"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/README.md",
+      "mode": 420,
+      "mtime_ns": 1790580630597621946,
+      "bytes": 3329,
+      "sha256": "3360693b5b2952571f72dcd9a89ef1d1b2180913036d01a95375ccc7deb3cdb8"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/build.sh",
+      "mode": 493,
+      "mtime_ns": 1790578919084656664,
+      "bytes": 1167,
+      "sha256": "349009ca9271dadf192f03b327fd1dc843033287ceb8c387178005b10bec9992"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/.gitignore",
+      "mode": 420,
+      "mtime_ns": 1790574138569411403,
+      "bytes": 17,
+      "sha256": "40e72e484b05cd4f193d13953c3f39603962726da93da80079adcf95baf166c9"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/Info.plist",
+      "mode": 420,
+      "mtime_ns": 1790607264419786214,
+      "bytes": 987,
+      "sha256": "c3f0e329afa37b6abae7587385b4de7dcdb8defc96ba085bf84e6d83e9ca94fa"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/Resources/icon.png",
+      "mode": 420,
+      "mtime_ns": 1790516348612228217,
+      "bytes": 140821,
+      "sha256": "ea8121f76142395842e36460265cb24567fc6af1073b30103a7c33553029a6f7"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/Resources/AppIcon.icns",
+      "mode": 420,
+      "mtime_ns": 1790516382215563690,
+      "bytes": 972994,
+      "sha256": "d4b27560f8ff5733f6e75b39a2113f4d001ed5d90a64bbee6c5b5f7d3063ce5f"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/Resources/donate.jpg",
+      "mode": 420,
+      "mtime_ns": 1790516349784509614,
+      "bytes": 109516,
+      "sha256": "7a91afe5bab1e131cae6a5b00bf455889817534e57c6bed72fb3db1b17e562d6"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/docs/ui-mac.png",
+      "mode": 420,
+      "mtime_ns": 1790580288250691662,
+      "bytes": 198816,
+      "sha256": "d1d0d74e53cbeaf5f90c8f3e22d78581f7eefd079a8764003a2d3cf63e39576f"
+    },
+    {
+      "path": "WorkBuddy/2026-09-27-20-43-24/xiaobai-helper-mac/Sources/XiaobaiHelper.swift",
+      "mode": 420,
+      "mtime_ns": 1790607252469667186,
+      "bytes": 34080,
+      "sha256": "902c4d4bc3bc85726aeda3b525e9980de207c84931f4600dead6323745940299"
+    }
+  ],
+  "excluded": [
+    "original course videos as requested",
+    "dependencies, caches, .git, build/dist/app/pvm packages; see inventory"
+  ],
+  "restore": "python3 restore.py --destination /path/to/restore-root"
+}
